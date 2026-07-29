@@ -162,6 +162,11 @@ canvas {
 }
 
 
+.axis-line {
+    stroke: #333;
+    stroke-width: 1px;
+}
+
 .axis-text {
     font-size: 12px;
     fill: #333;

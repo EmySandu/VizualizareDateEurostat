@@ -179,7 +179,7 @@ function deseneazaGraficSVG() {
     linie.setAttribute("y1", H - padding)
     linie.setAttribute("x2", W - padding)
     linie.setAttribute("y2", H - padding)
-    linie.setAttribute("stroke", "axis-line")
+    linie.setAttribute("class", "axis-line")
     svg.appendChild(linie)
 }
 
