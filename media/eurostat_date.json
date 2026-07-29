@@ -1,0 +1,7286 @@
+[
+  {
+    "tara": "BE",
+    "an": "2009",
+    "indicator": "PIB",
+    "valoare": 38740
+  },
+  {
+    "tara": "BE",
+    "an": "2010",
+    "indicator": "PIB",
+    "valoare": 39420
+  },
+  {
+    "tara": "BE",
+    "an": "2011",
+    "indicator": "PIB",
+    "valoare": 39670
+  },
+  {
+    "tara": "BE",
+    "an": "2012",
+    "indicator": "PIB",
+    "valoare": 39510
+  },
+  {
+    "tara": "BE",
+    "an": "2013",
+    "indicator": "PIB",
+    "valoare": 39440
+  },
+  {
+    "tara": "BE",
+    "an": "2014",
+    "indicator": "PIB",
+    "valoare": 39960
+  },
+  {
+    "tara": "BE",
+    "an": "2015",
+    "indicator": "PIB",
+    "valoare": 40310
+  },
+  {
+    "tara": "BE",
+    "an": "2016",
+    "indicator": "PIB",
+    "valoare": 40590
+  },
+  {
+    "tara": "BE",
+    "an": "2017",
+    "indicator": "PIB",
+    "valoare": 41030
+  },
+  {
+    "tara": "BE",
+    "an": "2018",
+    "indicator": "PIB",
+    "valoare": 41610
+  },
+  {
+    "tara": "BE",
+    "an": "2019",
+    "indicator": "PIB",
+    "valoare": 42400
+  },
+  {
+    "tara": "BE",
+    "an": "2020",
+    "indicator": "PIB",
+    "valoare": 40190
+  },
+  {
+    "tara": "BE",
+    "an": "2021",
+    "indicator": "PIB",
+    "valoare": 42530
+  },
+  {
+    "tara": "BE",
+    "an": "2022",
+    "indicator": "PIB",
+    "valoare": 43860
+  },
+  {
+    "tara": "BE",
+    "an": "2023",
+    "indicator": "PIB",
+    "valoare": 44230
+  },
+  {
+    "tara": "BG",
+    "an": "2009",
+    "indicator": "PIB",
+    "valoare": 6910
+  },
+  {
+    "tara": "BG",
+    "an": "2010",
+    "indicator": "PIB",
+    "valoare": 7060
+  },
+  {
+    "tara": "BG",
+    "an": "2011",
+    "indicator": "PIB",
+    "valoare": 7390
+  },
+  {
+    "tara": "BG",
+    "an": "2012",
+    "indicator": "PIB",
+    "valoare": 7530
+  },
+  {
+    "tara": "BG",
+    "an": "2013",
+    "indicator": "PIB",
+    "valoare": 7600
+  },
+  {
+    "tara": "BG",
+    "an": "2014",
+    "indicator": "PIB",
+    "valoare": 7770
+  },
+  {
+    "tara": "BG",
+    "an": "2015",
+    "indicator": "PIB",
+    "valoare": 8130
+  },
+  {
+    "tara": "BG",
+    "an": "2016",
+    "indicator": "PIB",
+    "valoare": 8490
+  },
+  {
+    "tara": "BG",
+    "an": "2017",
+    "indicator": "PIB",
+    "valoare": 8840
+  },
+  {
+    "tara": "BG",
+    "an": "2018",
+    "indicator": "PIB",
+    "valoare": 9170
+  },
+  {
+    "tara": "BG",
+    "an": "2019",
+    "indicator": "PIB",
+    "valoare": 9650
+  },
+  {
+    "tara": "BG",
+    "an": "2020",
+    "indicator": "PIB",
+    "valoare": 9440
+  },
+  {
+    "tara": "BG",
+    "an": "2021",
+    "indicator": "PIB",
+    "valoare": 10250
+  },
+  {
+    "tara": "BG",
+    "an": "2022",
+    "indicator": "PIB",
+    "valoare": 10740
+  },
+  {
+    "tara": "BG",
+    "an": "2023",
+    "indicator": "PIB",
+    "valoare": 10950
+  },
+  {
+    "tara": "CZ",
+    "an": "2009",
+    "indicator": "PIB",
+    "valoare": 17350
+  },
+  {
+    "tara": "CZ",
+    "an": "2010",
+    "indicator": "PIB",
+    "valoare": 17770
+  },
+  {
+    "tara": "CZ",
+    "an": "2011",
+    "indicator": "PIB",
+    "valoare": 18120
+  },
+  {
+    "tara": "CZ",
+    "an": "2012",
+    "indicator": "PIB",
+    "valoare": 17970
+  },
+  {
+    "tara": "CZ",
+    "an": "2013",
+    "indicator": "PIB",
+    "valoare": 17970
+  },
+  {
+    "tara": "CZ",
+    "an": "2014",
+    "indicator": "PIB",
+    "valoare": 18370
+  },
+  {
+    "tara": "CZ",
+    "an": "2015",
+    "indicator": "PIB",
+    "valoare": 19270
+  },
+  {
+    "tara": "CZ",
+    "an": "2016",
+    "indicator": "PIB",
+    "valoare": 19760
+  },
+  {
+    "tara": "CZ",
+    "an": "2017",
+    "indicator": "PIB",
+    "valoare": 20760
+  },
+  {
+    "tara": "CZ",
+    "an": "2018",
+    "indicator": "PIB",
+    "valoare": 21320
+  },
+  {
+    "tara": "CZ",
+    "an": "2019",
+    "indicator": "PIB",
+    "valoare": 22050
+  },
+  {
+    "tara": "CZ",
+    "an": "2020",
+    "indicator": "PIB",
+    "valoare": 20980
+  },
+  {
+    "tara": "CZ",
+    "an": "2021",
+    "indicator": "PIB",
+    "valoare": 21830
+  },
+  {
+    "tara": "CZ",
+    "an": "2022",
+    "indicator": "PIB",
+    "valoare": 21910
+  },
+  {
+    "tara": "CZ",
+    "an": "2023",
+    "indicator": "PIB",
+    "valoare": 21680
+  },
+  {
+    "tara": "DK",
+    "an": "2009",
+    "indicator": "PIB",
+    "valoare": 48460
+  },
+  {
+    "tara": "DK",
+    "an": "2010",
+    "indicator": "PIB",
+    "valoare": 49010
+  },
+  {
+    "tara": "DK",
+    "an": "2011",
+    "indicator": "PIB",
+    "valoare": 49440
+  },
+  {
+    "tara": "DK",
+    "an": "2012",
+    "indicator": "PIB",
+    "valoare": 49260
+  },
+  {
+    "tara": "DK",
+    "an": "2013",
+    "indicator": "PIB",
+    "valoare": 49750
+  },
+  {
+    "tara": "DK",
+    "an": "2014",
+    "indicator": "PIB",
+    "valoare": 50110
+  },
+  {
+    "tara": "DK",
+    "an": "2015",
+    "indicator": "PIB",
+    "valoare": 50810
+  },
+  {
+    "tara": "DK",
+    "an": "2016",
+    "indicator": "PIB",
+    "valoare": 51950
+  },
+  {
+    "tara": "DK",
+    "an": "2017",
+    "indicator": "PIB",
+    "valoare": 53200
+  },
+  {
+    "tara": "DK",
+    "an": "2018",
+    "indicator": "PIB",
+    "valoare": 53920
+  },
+  {
+    "tara": "DK",
+    "an": "2019",
+    "indicator": "PIB",
+    "valoare": 54630
+  },
+  {
+    "tara": "DK",
+    "an": "2020",
+    "indicator": "PIB",
+    "valoare": 53540
+  },
+  {
+    "tara": "DK",
+    "an": "2021",
+    "indicator": "PIB",
+    "valoare": 56780
+  },
+  {
+    "tara": "DK",
+    "an": "2022",
+    "indicator": "PIB",
+    "valoare": 56530
+  },
+  {
+    "tara": "DK",
+    "an": "2023",
+    "indicator": "PIB",
+    "valoare": 56470
+  },
+  {
+    "tara": "DE",
+    "an": "2009",
+    "indicator": "PIB",
+    "valoare": 36810
+  },
+  {
+    "tara": "DE",
+    "an": "2010",
+    "indicator": "PIB",
+    "valoare": 38430
+  },
+  {
+    "tara": "DE",
+    "an": "2011",
+    "indicator": "PIB",
+    "valoare": 39880
+  },
+  {
+    "tara": "DE",
+    "an": "2012",
+    "indicator": "PIB",
+    "valoare": 40010
+  },
+  {
+    "tara": "DE",
+    "an": "2013",
+    "indicator": "PIB",
+    "valoare": 40100
+  },
+  {
+    "tara": "DE",
+    "an": "2014",
+    "indicator": "PIB",
+    "valoare": 40850
+  },
+  {
+    "tara": "DE",
+    "an": "2015",
+    "indicator": "PIB",
+    "valoare": 41230
+  },
+  {
+    "tara": "DE",
+    "an": "2016",
+    "indicator": "PIB",
+    "valoare": 41880
+  },
+  {
+    "tara": "DE",
+    "an": "2017",
+    "indicator": "PIB",
+    "valoare": 42960
+  },
+  {
+    "tara": "DE",
+    "an": "2018",
+    "indicator": "PIB",
+    "valoare": 43390
+  },
+  {
+    "tara": "DE",
+    "an": "2019",
+    "indicator": "PIB",
+    "valoare": 43790
+  },
+  {
+    "tara": "DE",
+    "an": "2020",
+    "indicator": "PIB",
+    "valoare": 42020
+  },
+  {
+    "tara": "DE",
+    "an": "2021",
+    "indicator": "PIB",
+    "valoare": 43730
+  },
+  {
+    "tara": "DE",
+    "an": "2022",
+    "indicator": "PIB",
+    "valoare": 44230
+  },
+  {
+    "tara": "DE",
+    "an": "2023",
+    "indicator": "PIB",
+    "valoare": 43450
+  },
+  {
+    "tara": "EE",
+    "an": "2009",
+    "indicator": "PIB",
+    "valoare": 14980
+  },
+  {
+    "tara": "EE",
+    "an": "2010",
+    "indicator": "PIB",
+    "valoare": 15380
+  },
+  {
+    "tara": "EE",
+    "an": "2011",
+    "indicator": "PIB",
+    "valoare": 16590
+  },
+  {
+    "tara": "EE",
+    "an": "2012",
+    "indicator": "PIB",
+    "valoare": 17260
+  },
+  {
+    "tara": "EE",
+    "an": "2013",
+    "indicator": "PIB",
+    "valoare": 17630
+  },
+  {
+    "tara": "EE",
+    "an": "2014",
+    "indicator": "PIB",
+    "valoare": 18280
+  },
+  {
+    "tara": "EE",
+    "an": "2015",
+    "indicator": "PIB",
+    "valoare": 18650
+  },
+  {
+    "tara": "EE",
+    "an": "2016",
+    "indicator": "PIB",
+    "valoare": 19190
+  },
+  {
+    "tara": "EE",
+    "an": "2017",
+    "indicator": "PIB",
+    "valoare": 20270
+  },
+  {
+    "tara": "EE",
+    "an": "2018",
+    "indicator": "PIB",
+    "valoare": 20970
+  },
+  {
+    "tara": "EE",
+    "an": "2019",
+    "indicator": "PIB",
+    "valoare": 21650
+  },
+  {
+    "tara": "EE",
+    "an": "2020",
+    "indicator": "PIB",
+    "valoare": 20960
+  },
+  {
+    "tara": "EE",
+    "an": "2021",
+    "indicator": "PIB",
+    "valoare": 22670
+  },
+  {
+    "tara": "EE",
+    "an": "2022",
+    "indicator": "PIB",
+    "valoare": 22370
+  },
+  {
+    "tara": "EE",
+    "an": "2023",
+    "indicator": "PIB",
+    "valoare": 21210
+  },
+  {
+    "tara": "IE",
+    "an": "2009",
+    "indicator": "PIB",
+    "valoare": 43450
+  },
+  {
+    "tara": "IE",
+    "an": "2010",
+    "indicator": "PIB",
+    "valoare": 43990
+  },
+  {
+    "tara": "IE",
+    "an": "2011",
+    "indicator": "PIB",
+    "valoare": 44510
+  },
+  {
+    "tara": "IE",
+    "an": "2012",
+    "indicator": "PIB",
+    "valoare": 44150
+  },
+  {
+    "tara": "IE",
+    "an": "2013",
+    "indicator": "PIB",
+    "valoare": 44890
+  },
+  {
+    "tara": "IE",
+    "an": "2014",
+    "indicator": "PIB",
+    "valoare": 48770
+  },
+  {
+    "tara": "IE",
+    "an": "2015",
+    "indicator": "PIB",
+    "valoare": 60210
+  },
+  {
+    "tara": "IE",
+    "an": "2016",
+    "indicator": "PIB",
+    "valoare": 60220
+  },
+  {
+    "tara": "IE",
+    "an": "2017",
+    "indicator": "PIB",
+    "valoare": 65370
+  },
+  {
+    "tara": "IE",
+    "an": "2018",
+    "indicator": "PIB",
+    "valoare": 69390
+  },
+  {
+    "tara": "IE",
+    "an": "2019",
+    "indicator": "PIB",
+    "valoare": 71720
+  },
+  {
+    "tara": "IE",
+    "an": "2020",
+    "indicator": "PIB",
+    "valoare": 75820
+  },
+  {
+    "tara": "IE",
+    "an": "2021",
+    "indicator": "PIB",
+    "valoare": 87160
+  },
+  {
+    "tara": "IE",
+    "an": "2022",
+    "indicator": "PIB",
+    "valoare": 91760
+  },
+  {
+    "tara": "IE",
+    "an": "2023",
+    "indicator": "PIB",
+    "valoare": 87810
+  },
+  {
+    "tara": "EL",
+    "an": "2009",
+    "indicator": "PIB",
+    "valoare": 20490
+  },
+  {
+    "tara": "EL",
+    "an": "2010",
+    "indicator": "PIB",
+    "valoare": 19300
+  },
+  {
+    "tara": "EL",
+    "an": "2011",
+    "indicator": "PIB",
+    "valoare": 17420
+  },
+  {
+    "tara": "EL",
+    "an": "2012",
+    "indicator": "PIB",
+    "valoare": 16050
+  },
+  {
+    "tara": "EL",
+    "an": "2013",
+    "indicator": "PIB",
+    "valoare": 15800
+  },
+  {
+    "tara": "EL",
+    "an": "2014",
+    "indicator": "PIB",
+    "valoare": 16030
+  },
+  {
+    "tara": "EL",
+    "an": "2015",
+    "indicator": "PIB",
+    "valoare": 16100
+  },
+  {
+    "tara": "EL",
+    "an": "2016",
+    "indicator": "PIB",
+    "valoare": 16160
+  },
+  {
+    "tara": "EL",
+    "an": "2017",
+    "indicator": "PIB",
+    "valoare": 16430
+  },
+  {
+    "tara": "EL",
+    "an": "2018",
+    "indicator": "PIB",
+    "valoare": 16810
+  },
+  {
+    "tara": "EL",
+    "an": "2019",
+    "indicator": "PIB",
+    "valoare": 17210
+  },
+  {
+    "tara": "EL",
+    "an": "2020",
+    "indicator": "PIB",
+    "valoare": 15660
+  },
+  {
+    "tara": "EL",
+    "an": "2021",
+    "indicator": "PIB",
+    "valoare": 17110
+  },
+  {
+    "tara": "EL",
+    "an": "2022",
+    "indicator": "PIB",
+    "valoare": 18160
+  },
+  {
+    "tara": "EL",
+    "an": "2023",
+    "indicator": "PIB",
+    "valoare": 18600
+  },
+  {
+    "tara": "ES",
+    "an": "2009",
+    "indicator": "PIB",
+    "valoare": 24590
+  },
+  {
+    "tara": "ES",
+    "an": "2010",
+    "indicator": "PIB",
+    "valoare": 24510
+  },
+  {
+    "tara": "ES",
+    "an": "2011",
+    "indicator": "PIB",
+    "valoare": 24260
+  },
+  {
+    "tara": "ES",
+    "an": "2012",
+    "indicator": "PIB",
+    "valoare": 23560
+  },
+  {
+    "tara": "ES",
+    "an": "2013",
+    "indicator": "PIB",
+    "valoare": 23310
+  },
+  {
+    "tara": "ES",
+    "an": "2014",
+    "indicator": "PIB",
+    "valoare": 23730
+  },
+  {
+    "tara": "ES",
+    "an": "2015",
+    "indicator": "PIB",
+    "valoare": 24720
+  },
+  {
+    "tara": "ES",
+    "an": "2016",
+    "indicator": "PIB",
+    "valoare": 25420
+  },
+  {
+    "tara": "ES",
+    "an": "2017",
+    "indicator": "PIB",
+    "valoare": 26110
+  },
+  {
+    "tara": "ES",
+    "an": "2018",
+    "indicator": "PIB",
+    "valoare": 26620
+  },
+  {
+    "tara": "ES",
+    "an": "2019",
+    "indicator": "PIB",
+    "valoare": 26930
+  },
+  {
+    "tara": "ES",
+    "an": "2020",
+    "indicator": "PIB",
+    "valoare": 23850
+  },
+  {
+    "tara": "ES",
+    "an": "2021",
+    "indicator": "PIB",
+    "valoare": 25440
+  },
+  {
+    "tara": "ES",
+    "an": "2022",
+    "indicator": "PIB",
+    "valoare": 26820
+  },
+  {
+    "tara": "ES",
+    "an": "2023",
+    "indicator": "PIB",
+    "valoare": 27150
+  },
+  {
+    "tara": "FR",
+    "an": "2009",
+    "indicator": "PIB",
+    "valoare": 33800
+  },
+  {
+    "tara": "FR",
+    "an": "2010",
+    "indicator": "PIB",
+    "valoare": 34310
+  },
+  {
+    "tara": "FR",
+    "an": "2011",
+    "indicator": "PIB",
+    "valoare": 34990
+  },
+  {
+    "tara": "FR",
+    "an": "2012",
+    "indicator": "PIB",
+    "valoare": 34880
+  },
+  {
+    "tara": "FR",
+    "an": "2013",
+    "indicator": "PIB",
+    "valoare": 34990
+  },
+  {
+    "tara": "FR",
+    "an": "2014",
+    "indicator": "PIB",
+    "valoare": 35150
+  },
+  {
+    "tara": "FR",
+    "an": "2015",
+    "indicator": "PIB",
+    "valoare": 35370
+  },
+  {
+    "tara": "FR",
+    "an": "2016",
+    "indicator": "PIB",
+    "valoare": 35540
+  },
+  {
+    "tara": "FR",
+    "an": "2017",
+    "indicator": "PIB",
+    "valoare": 36140
+  },
+  {
+    "tara": "FR",
+    "an": "2018",
+    "indicator": "PIB",
+    "valoare": 36570
+  },
+  {
+    "tara": "FR",
+    "an": "2019",
+    "indicator": "PIB",
+    "valoare": 37160
+  },
+  {
+    "tara": "FR",
+    "an": "2020",
+    "indicator": "PIB",
+    "valoare": 34280
+  },
+  {
+    "tara": "FR",
+    "an": "2021",
+    "indicator": "PIB",
+    "valoare": 36470
+  },
+  {
+    "tara": "FR",
+    "an": "2022",
+    "indicator": "PIB",
+    "valoare": 37320
+  },
+  {
+    "tara": "FR",
+    "an": "2023",
+    "indicator": "PIB",
+    "valoare": 37760
+  },
+  {
+    "tara": "HR",
+    "an": "2009",
+    "indicator": "PIB",
+    "valoare": 11570
+  },
+  {
+    "tara": "HR",
+    "an": "2010",
+    "indicator": "PIB",
+    "valoare": 11440
+  },
+  {
+    "tara": "HR",
+    "an": "2011",
+    "indicator": "PIB",
+    "valoare": 11470
+  },
+  {
+    "tara": "HR",
+    "an": "2012",
+    "indicator": "PIB",
+    "valoare": 11270
+  },
+  {
+    "tara": "HR",
+    "an": "2013",
+    "indicator": "PIB",
+    "valoare": 11340
+  },
+  {
+    "tara": "HR",
+    "an": "2014",
+    "indicator": "PIB",
+    "valoare": 11370
+  },
+  {
+    "tara": "HR",
+    "an": "2015",
+    "indicator": "PIB",
+    "valoare": 11760
+  },
+  {
+    "tara": "HR",
+    "an": "2016",
+    "indicator": "PIB",
+    "valoare": 12320
+  },
+  {
+    "tara": "HR",
+    "an": "2017",
+    "indicator": "PIB",
+    "valoare": 12910
+  },
+  {
+    "tara": "HR",
+    "an": "2018",
+    "indicator": "PIB",
+    "valoare": 13460
+  },
+  {
+    "tara": "HR",
+    "an": "2019",
+    "indicator": "PIB",
+    "valoare": 14020
+  },
+  {
+    "tara": "HR",
+    "an": "2020",
+    "indicator": "PIB",
+    "valoare": 12980
+  },
+  {
+    "tara": "HR",
+    "an": "2021",
+    "indicator": "PIB",
+    "valoare": 14750
+  },
+  {
+    "tara": "HR",
+    "an": "2022",
+    "indicator": "PIB",
+    "valoare": 15900
+  },
+  {
+    "tara": "HR",
+    "an": "2023",
+    "indicator": "PIB",
+    "valoare": 16490
+  },
+  {
+    "tara": "IT",
+    "an": "2009",
+    "indicator": "PIB",
+    "valoare": 30110
+  },
+  {
+    "tara": "IT",
+    "an": "2010",
+    "indicator": "PIB",
+    "valoare": 30440
+  },
+  {
+    "tara": "IT",
+    "an": "2011",
+    "indicator": "PIB",
+    "valoare": 30550
+  },
+  {
+    "tara": "IT",
+    "an": "2012",
+    "indicator": "PIB",
+    "valoare": 29510
+  },
+  {
+    "tara": "IT",
+    "an": "2013",
+    "indicator": "PIB",
+    "valoare": 28920
+  },
+  {
+    "tara": "IT",
+    "an": "2014",
+    "indicator": "PIB",
+    "valoare": 28910
+  },
+  {
+    "tara": "IT",
+    "an": "2015",
+    "indicator": "PIB",
+    "valoare": 29210
+  },
+  {
+    "tara": "IT",
+    "an": "2016",
+    "indicator": "PIB",
+    "valoare": 29630
+  },
+  {
+    "tara": "IT",
+    "an": "2017",
+    "indicator": "PIB",
+    "valoare": 30160
+  },
+  {
+    "tara": "IT",
+    "an": "2018",
+    "indicator": "PIB",
+    "valoare": 30470
+  },
+  {
+    "tara": "IT",
+    "an": "2019",
+    "indicator": "PIB",
+    "valoare": 30680
+  },
+  {
+    "tara": "IT",
+    "an": "2020",
+    "indicator": "PIB",
+    "valoare": 28100
+  },
+  {
+    "tara": "IT",
+    "an": "2021",
+    "indicator": "PIB",
+    "valoare": 30760
+  },
+  {
+    "tara": "IT",
+    "an": "2022",
+    "indicator": "PIB",
+    "valoare": 32310
+  },
+  {
+    "tara": "IT",
+    "an": "2023",
+    "indicator": "PIB",
+    "valoare": 32640
+  },
+  {
+    "tara": "CY",
+    "an": "2009",
+    "indicator": "PIB",
+    "valoare": 23980
+  },
+  {
+    "tara": "CY",
+    "an": "2010",
+    "indicator": "PIB",
+    "valoare": 23890
+  },
+  {
+    "tara": "CY",
+    "an": "2011",
+    "indicator": "PIB",
+    "valoare": 23390
+  },
+  {
+    "tara": "CY",
+    "an": "2012",
+    "indicator": "PIB",
+    "valoare": 22280
+  },
+  {
+    "tara": "CY",
+    "an": "2013",
+    "indicator": "PIB",
+    "valoare": 20830
+  },
+  {
+    "tara": "CY",
+    "an": "2014",
+    "indicator": "PIB",
+    "valoare": 20490
+  },
+  {
+    "tara": "CY",
+    "an": "2015",
+    "indicator": "PIB",
+    "valoare": 21140
+  },
+  {
+    "tara": "CY",
+    "an": "2016",
+    "indicator": "PIB",
+    "valoare": 22410
+  },
+  {
+    "tara": "CY",
+    "an": "2017",
+    "indicator": "PIB",
+    "valoare": 23500
+  },
+  {
+    "tara": "CY",
+    "an": "2018",
+    "indicator": "PIB",
+    "valoare": 24690
+  },
+  {
+    "tara": "CY",
+    "an": "2019",
+    "indicator": "PIB",
+    "valoare": 25790
+  },
+  {
+    "tara": "CY",
+    "an": "2020",
+    "indicator": "PIB",
+    "valoare": 24630
+  },
+  {
+    "tara": "CY",
+    "an": "2021",
+    "indicator": "PIB",
+    "valoare": 27030
+  },
+  {
+    "tara": "CY",
+    "an": "2022",
+    "indicator": "PIB",
+    "valoare": 28730
+  },
+  {
+    "tara": "CY",
+    "an": "2023",
+    "indicator": "PIB",
+    "valoare": 29200
+  },
+  {
+    "tara": "LV",
+    "an": "2009",
+    "indicator": "PIB",
+    "valoare": 11020
+  },
+  {
+    "tara": "LV",
+    "an": "2010",
+    "indicator": "PIB",
+    "valoare": 10840
+  },
+  {
+    "tara": "LV",
+    "an": "2011",
+    "indicator": "PIB",
+    "valoare": 11380
+  },
+  {
+    "tara": "LV",
+    "an": "2012",
+    "indicator": "PIB",
+    "valoare": 12360
+  },
+  {
+    "tara": "LV",
+    "an": "2013",
+    "indicator": "PIB",
+    "valoare": 12750
+  },
+  {
+    "tara": "LV",
+    "an": "2014",
+    "indicator": "PIB",
+    "valoare": 13140
+  },
+  {
+    "tara": "LV",
+    "an": "2015",
+    "indicator": "PIB",
+    "valoare": 13750
+  },
+  {
+    "tara": "LV",
+    "an": "2016",
+    "indicator": "PIB",
+    "valoare": 14230
+  },
+  {
+    "tara": "LV",
+    "an": "2017",
+    "indicator": "PIB",
+    "valoare": 14850
+  },
+  {
+    "tara": "LV",
+    "an": "2018",
+    "indicator": "PIB",
+    "valoare": 15610
+  },
+  {
+    "tara": "LV",
+    "an": "2019",
+    "indicator": "PIB",
+    "valoare": 15820
+  },
+  {
+    "tara": "LV",
+    "an": "2020",
+    "indicator": "PIB",
+    "valoare": 15370
+  },
+  {
+    "tara": "LV",
+    "an": "2021",
+    "indicator": "PIB",
+    "valoare": 16580
+  },
+  {
+    "tara": "LV",
+    "an": "2022",
+    "indicator": "PIB",
+    "valoare": 16890
+  },
+  {
+    "tara": "LV",
+    "an": "2023",
+    "indicator": "PIB",
+    "valoare": 16770
+  },
+  {
+    "tara": "LT",
+    "an": "2009",
+    "indicator": "PIB",
+    "valoare": 10880
+  },
+  {
+    "tara": "LT",
+    "an": "2010",
+    "indicator": "PIB",
+    "valoare": 11160
+  },
+  {
+    "tara": "LT",
+    "an": "2011",
+    "indicator": "PIB",
+    "valoare": 12140
+  },
+  {
+    "tara": "LT",
+    "an": "2012",
+    "indicator": "PIB",
+    "valoare": 12830
+  },
+  {
+    "tara": "LT",
+    "an": "2013",
+    "indicator": "PIB",
+    "valoare": 13480
+  },
+  {
+    "tara": "LT",
+    "an": "2014",
+    "indicator": "PIB",
+    "valoare": 14100
+  },
+  {
+    "tara": "LT",
+    "an": "2015",
+    "indicator": "PIB",
+    "valoare": 14630
+  },
+  {
+    "tara": "LT",
+    "an": "2016",
+    "indicator": "PIB",
+    "valoare": 15200
+  },
+  {
+    "tara": "LT",
+    "an": "2017",
+    "indicator": "PIB",
+    "valoare": 16090
+  },
+  {
+    "tara": "LT",
+    "an": "2018",
+    "indicator": "PIB",
+    "valoare": 17030
+  },
+  {
+    "tara": "LT",
+    "an": "2019",
+    "indicator": "PIB",
+    "valoare": 17870
+  },
+  {
+    "tara": "LT",
+    "an": "2020",
+    "indicator": "PIB",
+    "valoare": 17890
+  },
+  {
+    "tara": "LT",
+    "an": "2021",
+    "indicator": "PIB",
+    "valoare": 19040
+  },
+  {
+    "tara": "LT",
+    "an": "2022",
+    "indicator": "PIB",
+    "valoare": 19350
+  },
+  {
+    "tara": "LT",
+    "an": "2023",
+    "indicator": "PIB",
+    "valoare": 19220
+  },
+  {
+    "tara": "LU",
+    "an": "2009",
+    "indicator": "PIB",
+    "valoare": 101540
+  },
+  {
+    "tara": "LU",
+    "an": "2010",
+    "indicator": "PIB",
+    "valoare": 103430
+  },
+  {
+    "tara": "LU",
+    "an": "2011",
+    "indicator": "PIB",
+    "valoare": 102110
+  },
+  {
+    "tara": "LU",
+    "an": "2012",
+    "indicator": "PIB",
+    "valoare": 101440
+  },
+  {
+    "tara": "LU",
+    "an": "2013",
+    "indicator": "PIB",
+    "valoare": 102010
+  },
+  {
+    "tara": "LU",
+    "an": "2014",
+    "indicator": "PIB",
+    "valoare": 102240
+  },
+  {
+    "tara": "LU",
+    "an": "2015",
+    "indicator": "PIB",
+    "valoare": 102530
+  },
+  {
+    "tara": "LU",
+    "an": "2016",
+    "indicator": "PIB",
+    "valoare": 104920
+  },
+  {
+    "tara": "LU",
+    "an": "2017",
+    "indicator": "PIB",
+    "valoare": 104020
+  },
+  {
+    "tara": "LU",
+    "an": "2018",
+    "indicator": "PIB",
+    "valoare": 103640
+  },
+  {
+    "tara": "LU",
+    "an": "2019",
+    "indicator": "PIB",
+    "valoare": 104310
+  },
+  {
+    "tara": "LU",
+    "an": "2020",
+    "indicator": "PIB",
+    "valoare": 102190
+  },
+  {
+    "tara": "LU",
+    "an": "2021",
+    "indicator": "PIB",
+    "valoare": 107570
+  },
+  {
+    "tara": "LU",
+    "an": "2022",
+    "indicator": "PIB",
+    "valoare": 104100
+  },
+  {
+    "tara": "LU",
+    "an": "2023",
+    "indicator": "PIB",
+    "valoare": 102250
+  },
+  {
+    "tara": "HU",
+    "an": "2009",
+    "indicator": "PIB",
+    "valoare": 10920
+  },
+  {
+    "tara": "HU",
+    "an": "2010",
+    "indicator": "PIB",
+    "valoare": 11060
+  },
+  {
+    "tara": "HU",
+    "an": "2011",
+    "indicator": "PIB",
+    "valoare": 11300
+  },
+  {
+    "tara": "HU",
+    "an": "2012",
+    "indicator": "PIB",
+    "valoare": 11220
+  },
+  {
+    "tara": "HU",
+    "an": "2013",
+    "indicator": "PIB",
+    "valoare": 11490
+  },
+  {
+    "tara": "HU",
+    "an": "2014",
+    "indicator": "PIB",
+    "valoare": 12040
+  },
+  {
+    "tara": "HU",
+    "an": "2015",
+    "indicator": "PIB",
+    "valoare": 12530
+  },
+  {
+    "tara": "HU",
+    "an": "2016",
+    "indicator": "PIB",
+    "valoare": 12880
+  },
+  {
+    "tara": "HU",
+    "an": "2017",
+    "indicator": "PIB",
+    "valoare": 13460
+  },
+  {
+    "tara": "HU",
+    "an": "2018",
+    "indicator": "PIB",
+    "valoare": 14240
+  },
+  {
+    "tara": "HU",
+    "an": "2019",
+    "indicator": "PIB",
+    "valoare": 14980
+  },
+  {
+    "tara": "HU",
+    "an": "2020",
+    "indicator": "PIB",
+    "valoare": 14370
+  },
+  {
+    "tara": "HU",
+    "an": "2021",
+    "indicator": "PIB",
+    "valoare": 15470
+  },
+  {
+    "tara": "HU",
+    "an": "2022",
+    "indicator": "PIB",
+    "valoare": 16160
+  },
+  {
+    "tara": "HU",
+    "an": "2023",
+    "indicator": "PIB",
+    "valoare": 16050
+  },
+  {
+    "tara": "MT",
+    "an": "2009",
+    "indicator": "PIB",
+    "valoare": 19630
+  },
+  {
+    "tara": "MT",
+    "an": "2010",
+    "indicator": "PIB",
+    "valoare": 20750
+  },
+  {
+    "tara": "MT",
+    "an": "2011",
+    "indicator": "PIB",
+    "valoare": 20860
+  },
+  {
+    "tara": "MT",
+    "an": "2012",
+    "indicator": "PIB",
+    "valoare": 21540
+  },
+  {
+    "tara": "MT",
+    "an": "2013",
+    "indicator": "PIB",
+    "valoare": 22600
+  },
+  {
+    "tara": "MT",
+    "an": "2014",
+    "indicator": "PIB",
+    "valoare": 23840
+  },
+  {
+    "tara": "MT",
+    "an": "2015",
+    "indicator": "PIB",
+    "valoare": 25520
+  },
+  {
+    "tara": "MT",
+    "an": "2016",
+    "indicator": "PIB",
+    "valoare": 25960
+  },
+  {
+    "tara": "MT",
+    "an": "2017",
+    "indicator": "PIB",
+    "valoare": 28530
+  },
+  {
+    "tara": "MT",
+    "an": "2018",
+    "indicator": "PIB",
+    "valoare": 29510
+  },
+  {
+    "tara": "MT",
+    "an": "2019",
+    "indicator": "PIB",
+    "valoare": 29480
+  },
+  {
+    "tara": "MT",
+    "an": "2020",
+    "indicator": "PIB",
+    "valoare": 27870
+  },
+  {
+    "tara": "MT",
+    "an": "2021",
+    "indicator": "PIB",
+    "valoare": 31420
+  },
+  {
+    "tara": "MT",
+    "an": "2022",
+    "indicator": "PIB",
+    "valoare": 31400
+  },
+  {
+    "tara": "MT",
+    "an": "2023",
+    "indicator": "PIB",
+    "valoare": 33380
+  },
+  {
+    "tara": "NL",
+    "an": "2009",
+    "indicator": "PIB",
+    "valoare": 44050
+  },
+  {
+    "tara": "NL",
+    "an": "2010",
+    "indicator": "PIB",
+    "valoare": 44400
+  },
+  {
+    "tara": "NL",
+    "an": "2011",
+    "indicator": "PIB",
+    "valoare": 44980
+  },
+  {
+    "tara": "NL",
+    "an": "2012",
+    "indicator": "PIB",
+    "valoare": 44370
+  },
+  {
+    "tara": "NL",
+    "an": "2013",
+    "indicator": "PIB",
+    "valoare": 44230
+  },
+  {
+    "tara": "NL",
+    "an": "2014",
+    "indicator": "PIB",
+    "valoare": 44780
+  },
+  {
+    "tara": "NL",
+    "an": "2015",
+    "indicator": "PIB",
+    "valoare": 45530
+  },
+  {
+    "tara": "NL",
+    "an": "2016",
+    "indicator": "PIB",
+    "valoare": 46380
+  },
+  {
+    "tara": "NL",
+    "an": "2017",
+    "indicator": "PIB",
+    "valoare": 47390
+  },
+  {
+    "tara": "NL",
+    "an": "2018",
+    "indicator": "PIB",
+    "valoare": 48180
+  },
+  {
+    "tara": "NL",
+    "an": "2019",
+    "indicator": "PIB",
+    "valoare": 48970
+  },
+  {
+    "tara": "NL",
+    "an": "2020",
+    "indicator": "PIB",
+    "valoare": 46810
+  },
+  {
+    "tara": "NL",
+    "an": "2021",
+    "indicator": "PIB",
+    "valoare": 49490
+  },
+  {
+    "tara": "NL",
+    "an": "2022",
+    "indicator": "PIB",
+    "valoare": 51480
+  },
+  {
+    "tara": "NL",
+    "an": "2023",
+    "indicator": "PIB",
+    "valoare": 50660
+  },
+  {
+    "tara": "AT",
+    "an": "2009",
+    "indicator": "PIB",
+    "valoare": 41620
+  },
+  {
+    "tara": "AT",
+    "an": "2010",
+    "indicator": "PIB",
+    "valoare": 42280
+  },
+  {
+    "tara": "AT",
+    "an": "2011",
+    "indicator": "PIB",
+    "valoare": 43370
+  },
+  {
+    "tara": "AT",
+    "an": "2012",
+    "indicator": "PIB",
+    "valoare": 43450
+  },
+  {
+    "tara": "AT",
+    "an": "2013",
+    "indicator": "PIB",
+    "valoare": 43080
+  },
+  {
+    "tara": "AT",
+    "an": "2014",
+    "indicator": "PIB",
+    "valoare": 43070
+  },
+  {
+    "tara": "AT",
+    "an": "2015",
+    "indicator": "PIB",
+    "valoare": 43200
+  },
+  {
+    "tara": "AT",
+    "an": "2016",
+    "indicator": "PIB",
+    "valoare": 43550
+  },
+  {
+    "tara": "AT",
+    "an": "2017",
+    "indicator": "PIB",
+    "valoare": 44260
+  },
+  {
+    "tara": "AT",
+    "an": "2018",
+    "indicator": "PIB",
+    "valoare": 45140
+  },
+  {
+    "tara": "AT",
+    "an": "2019",
+    "indicator": "PIB",
+    "valoare": 45730
+  },
+  {
+    "tara": "AT",
+    "an": "2020",
+    "indicator": "PIB",
+    "valoare": 42650
+  },
+  {
+    "tara": "AT",
+    "an": "2021",
+    "indicator": "PIB",
+    "valoare": 44580
+  },
+  {
+    "tara": "AT",
+    "an": "2022",
+    "indicator": "PIB",
+    "valoare": 46430
+  },
+  {
+    "tara": "AT",
+    "an": "2023",
+    "indicator": "PIB",
+    "valoare": 45670
+  },
+  {
+    "tara": "PL",
+    "an": "2009",
+    "indicator": "PIB",
+    "valoare": 9810
+  },
+  {
+    "tara": "PL",
+    "an": "2010",
+    "indicator": "PIB",
+    "valoare": 10150
+  },
+  {
+    "tara": "PL",
+    "an": "2011",
+    "indicator": "PIB",
+    "valoare": 10680
+  },
+  {
+    "tara": "PL",
+    "an": "2012",
+    "indicator": "PIB",
+    "valoare": 10840
+  },
+  {
+    "tara": "PL",
+    "an": "2013",
+    "indicator": "PIB",
+    "valoare": 10930
+  },
+  {
+    "tara": "PL",
+    "an": "2014",
+    "indicator": "PIB",
+    "valoare": 11360
+  },
+  {
+    "tara": "PL",
+    "an": "2015",
+    "indicator": "PIB",
+    "valoare": 11870
+  },
+  {
+    "tara": "PL",
+    "an": "2016",
+    "indicator": "PIB",
+    "valoare": 12240
+  },
+  {
+    "tara": "PL",
+    "an": "2017",
+    "indicator": "PIB",
+    "valoare": 12870
+  },
+  {
+    "tara": "PL",
+    "an": "2018",
+    "indicator": "PIB",
+    "valoare": 13680
+  },
+  {
+    "tara": "PL",
+    "an": "2019",
+    "indicator": "PIB",
+    "valoare": 14310
+  },
+  {
+    "tara": "PL",
+    "an": "2020",
+    "indicator": "PIB",
+    "valoare": 14310
+  },
+  {
+    "tara": "PL",
+    "an": "2021",
+    "indicator": "PIB",
+    "valoare": 15380
+  },
+  {
+    "tara": "PL",
+    "an": "2022",
+    "indicator": "PIB",
+    "valoare": 15840
+  },
+  {
+    "tara": "PL",
+    "an": "2023",
+    "indicator": "PIB",
+    "valoare": 15950
+  },
+  {
+    "tara": "PT",
+    "an": "2009",
+    "indicator": "PIB",
+    "valoare": 19120
+  },
+  {
+    "tara": "PT",
+    "an": "2010",
+    "indicator": "PIB",
+    "valoare": 19440
+  },
+  {
+    "tara": "PT",
+    "an": "2011",
+    "indicator": "PIB",
+    "valoare": 19110
+  },
+  {
+    "tara": "PT",
+    "an": "2012",
+    "indicator": "PIB",
+    "valoare": 18410
+  },
+  {
+    "tara": "PT",
+    "an": "2013",
+    "indicator": "PIB",
+    "valoare": 18330
+  },
+  {
+    "tara": "PT",
+    "an": "2014",
+    "indicator": "PIB",
+    "valoare": 18560
+  },
+  {
+    "tara": "PT",
+    "an": "2015",
+    "indicator": "PIB",
+    "valoare": 18920
+  },
+  {
+    "tara": "PT",
+    "an": "2016",
+    "indicator": "PIB",
+    "valoare": 19350
+  },
+  {
+    "tara": "PT",
+    "an": "2017",
+    "indicator": "PIB",
+    "valoare": 20020
+  },
+  {
+    "tara": "PT",
+    "an": "2018",
+    "indicator": "PIB",
+    "valoare": 20620
+  },
+  {
+    "tara": "PT",
+    "an": "2019",
+    "indicator": "PIB",
+    "valoare": 21150
+  },
+  {
+    "tara": "PT",
+    "an": "2020",
+    "indicator": "PIB",
+    "valoare": 19360
+  },
+  {
+    "tara": "PT",
+    "an": "2021",
+    "indicator": "PIB",
+    "valoare": 20390
+  },
+  {
+    "tara": "PT",
+    "an": "2022",
+    "indicator": "PIB",
+    "valoare": 21690
+  },
+  {
+    "tara": "PT",
+    "an": "2023",
+    "indicator": "PIB",
+    "valoare": 22130
+  },
+  {
+    "tara": "RO",
+    "an": "2009",
+    "indicator": "PIB",
+    "valoare": 8330
+  },
+  {
+    "tara": "RO",
+    "an": "2010",
+    "indicator": "PIB",
+    "valoare": 8050
+  },
+  {
+    "tara": "RO",
+    "an": "2011",
+    "indicator": "PIB",
+    "valoare": 8460
+  },
+  {
+    "tara": "RO",
+    "an": "2012",
+    "indicator": "PIB",
+    "valoare": 8660
+  },
+  {
+    "tara": "RO",
+    "an": "2013",
+    "indicator": "PIB",
+    "valoare": 8710
+  },
+  {
+    "tara": "RO",
+    "an": "2014",
+    "indicator": "PIB",
+    "valoare": 9100
+  },
+  {
+    "tara": "RO",
+    "an": "2015",
+    "indicator": "PIB",
+    "valoare": 9430
+  },
+  {
+    "tara": "RO",
+    "an": "2016",
+    "indicator": "PIB",
+    "valoare": 9760
+  },
+  {
+    "tara": "RO",
+    "an": "2017",
+    "indicator": "PIB",
+    "valoare": 10620
+  },
+  {
+    "tara": "RO",
+    "an": "2018",
+    "indicator": "PIB",
+    "valoare": 11260
+  },
+  {
+    "tara": "RO",
+    "an": "2019",
+    "indicator": "PIB",
+    "valoare": 11760
+  },
+  {
+    "tara": "RO",
+    "an": "2020",
+    "indicator": "PIB",
+    "valoare": 11390
+  },
+  {
+    "tara": "RO",
+    "an": "2021",
+    "indicator": "PIB",
+    "valoare": 12130
+  },
+  {
+    "tara": "RO",
+    "an": "2022",
+    "indicator": "PIB",
+    "valoare": 12690
+  },
+  {
+    "tara": "RO",
+    "an": "2023",
+    "indicator": "PIB",
+    "valoare": 12970
+  },
+  {
+    "tara": "SI",
+    "an": "2009",
+    "indicator": "PIB",
+    "valoare": 19770
+  },
+  {
+    "tara": "SI",
+    "an": "2010",
+    "indicator": "PIB",
+    "valoare": 19920
+  },
+  {
+    "tara": "SI",
+    "an": "2011",
+    "indicator": "PIB",
+    "valoare": 20010
+  },
+  {
+    "tara": "SI",
+    "an": "2012",
+    "indicator": "PIB",
+    "valoare": 19390
+  },
+  {
+    "tara": "SI",
+    "an": "2013",
+    "indicator": "PIB",
+    "valoare": 19210
+  },
+  {
+    "tara": "SI",
+    "an": "2014",
+    "indicator": "PIB",
+    "valoare": 19720
+  },
+  {
+    "tara": "SI",
+    "an": "2015",
+    "indicator": "PIB",
+    "valoare": 20170
+  },
+  {
+    "tara": "SI",
+    "an": "2016",
+    "indicator": "PIB",
+    "valoare": 20770
+  },
+  {
+    "tara": "SI",
+    "an": "2017",
+    "indicator": "PIB",
+    "valoare": 21830
+  },
+  {
+    "tara": "SI",
+    "an": "2018",
+    "indicator": "PIB",
+    "valoare": 22720
+  },
+  {
+    "tara": "SI",
+    "an": "2019",
+    "indicator": "PIB",
+    "valoare": 23330
+  },
+  {
+    "tara": "SI",
+    "an": "2020",
+    "indicator": "PIB",
+    "valoare": 22230
+  },
+  {
+    "tara": "SI",
+    "an": "2021",
+    "indicator": "PIB",
+    "valoare": 24040
+  },
+  {
+    "tara": "SI",
+    "an": "2022",
+    "indicator": "PIB",
+    "valoare": 24660
+  },
+  {
+    "tara": "SI",
+    "an": "2023",
+    "indicator": "PIB",
+    "valoare": 25120
+  },
+  {
+    "tara": "SK",
+    "an": "2009",
+    "indicator": "PIB",
+    "valoare": 13230
+  },
+  {
+    "tara": "SK",
+    "an": "2010",
+    "indicator": "PIB",
+    "valoare": 14100
+  },
+  {
+    "tara": "SK",
+    "an": "2011",
+    "indicator": "PIB",
+    "valoare": 14540
+  },
+  {
+    "tara": "SK",
+    "an": "2012",
+    "indicator": "PIB",
+    "valoare": 14750
+  },
+  {
+    "tara": "SK",
+    "an": "2013",
+    "indicator": "PIB",
+    "valoare": 14830
+  },
+  {
+    "tara": "SK",
+    "an": "2014",
+    "indicator": "PIB",
+    "valoare": 15220
+  },
+  {
+    "tara": "SK",
+    "an": "2015",
+    "indicator": "PIB",
+    "valoare": 16000
+  },
+  {
+    "tara": "SK",
+    "an": "2016",
+    "indicator": "PIB",
+    "valoare": 16280
+  },
+  {
+    "tara": "SK",
+    "an": "2017",
+    "indicator": "PIB",
+    "valoare": 16730
+  },
+  {
+    "tara": "SK",
+    "an": "2018",
+    "indicator": "PIB",
+    "valoare": 17380
+  },
+  {
+    "tara": "SK",
+    "an": "2019",
+    "indicator": "PIB",
+    "valoare": 17760
+  },
+  {
+    "tara": "SK",
+    "an": "2020",
+    "indicator": "PIB",
+    "valoare": 17270
+  },
+  {
+    "tara": "SK",
+    "an": "2021",
+    "indicator": "PIB",
+    "valoare": 18320
+  },
+  {
+    "tara": "SK",
+    "an": "2022",
+    "indicator": "PIB",
+    "valoare": 18360
+  },
+  {
+    "tara": "SK",
+    "an": "2023",
+    "indicator": "PIB",
+    "valoare": 18750
+  },
+  {
+    "tara": "FI",
+    "an": "2009",
+    "indicator": "PIB",
+    "valoare": 40570
+  },
+  {
+    "tara": "FI",
+    "an": "2010",
+    "indicator": "PIB",
+    "valoare": 41660
+  },
+  {
+    "tara": "FI",
+    "an": "2011",
+    "indicator": "PIB",
+    "valoare": 42460
+  },
+  {
+    "tara": "FI",
+    "an": "2012",
+    "indicator": "PIB",
+    "valoare": 41620
+  },
+  {
+    "tara": "FI",
+    "an": "2013",
+    "indicator": "PIB",
+    "valoare": 41020
+  },
+  {
+    "tara": "FI",
+    "an": "2014",
+    "indicator": "PIB",
+    "valoare": 40650
+  },
+  {
+    "tara": "FI",
+    "an": "2015",
+    "indicator": "PIB",
+    "valoare": 40700
+  },
+  {
+    "tara": "FI",
+    "an": "2016",
+    "indicator": "PIB",
+    "valoare": 41640
+  },
+  {
+    "tara": "FI",
+    "an": "2017",
+    "indicator": "PIB",
+    "valoare": 42910
+  },
+  {
+    "tara": "FI",
+    "an": "2018",
+    "indicator": "PIB",
+    "valoare": 43360
+  },
+  {
+    "tara": "FI",
+    "an": "2019",
+    "indicator": "PIB",
+    "valoare": 43910
+  },
+  {
+    "tara": "FI",
+    "an": "2020",
+    "indicator": "PIB",
+    "valoare": 42740
+  },
+  {
+    "tara": "FI",
+    "an": "2021",
+    "indicator": "PIB",
+    "valoare": 43800
+  },
+  {
+    "tara": "FI",
+    "an": "2022",
+    "indicator": "PIB",
+    "valoare": 44010
+  },
+  {
+    "tara": "FI",
+    "an": "2023",
+    "indicator": "PIB",
+    "valoare": 43280
+  },
+  {
+    "tara": "SE",
+    "an": "2009",
+    "indicator": "PIB",
+    "valoare": 41130
+  },
+  {
+    "tara": "SE",
+    "an": "2010",
+    "indicator": "PIB",
+    "valoare": 43130
+  },
+  {
+    "tara": "SE",
+    "an": "2011",
+    "indicator": "PIB",
+    "valoare": 44150
+  },
+  {
+    "tara": "SE",
+    "an": "2012",
+    "indicator": "PIB",
+    "valoare": 43650
+  },
+  {
+    "tara": "SE",
+    "an": "2013",
+    "indicator": "PIB",
+    "valoare": 43770
+  },
+  {
+    "tara": "SE",
+    "an": "2014",
+    "indicator": "PIB",
+    "valoare": 44330
+  },
+  {
+    "tara": "SE",
+    "an": "2015",
+    "indicator": "PIB",
+    "valoare": 45790
+  },
+  {
+    "tara": "SE",
+    "an": "2016",
+    "indicator": "PIB",
+    "valoare": 46220
+  },
+  {
+    "tara": "SE",
+    "an": "2017",
+    "indicator": "PIB",
+    "valoare": 46420
+  },
+  {
+    "tara": "SE",
+    "an": "2018",
+    "indicator": "PIB",
+    "valoare": 46700
+  },
+  {
+    "tara": "SE",
+    "an": "2019",
+    "indicator": "PIB",
+    "valoare": 47410
+  },
+  {
+    "tara": "SE",
+    "an": "2020",
+    "indicator": "PIB",
+    "valoare": 46180
+  },
+  {
+    "tara": "SE",
+    "an": "2021",
+    "indicator": "PIB",
+    "valoare": 48300
+  },
+  {
+    "tara": "SE",
+    "an": "2022",
+    "indicator": "PIB",
+    "valoare": 48390
+  },
+  {
+    "tara": "SE",
+    "an": "2023",
+    "indicator": "PIB",
+    "valoare": 47960
+  },
+  {
+    "tara": "BE",
+    "an": "2009",
+    "indicator": "SV",
+    "valoare": 79.4
+  },
+  {
+    "tara": "BE",
+    "an": "2010",
+    "indicator": "SV",
+    "valoare": 79.6
+  },
+  {
+    "tara": "BE",
+    "an": "2011",
+    "indicator": "SV",
+    "valoare": 79.9
+  },
+  {
+    "tara": "BE",
+    "an": "2012",
+    "indicator": "SV",
+    "valoare": 79.8
+  },
+  {
+    "tara": "BE",
+    "an": "2013",
+    "indicator": "SV",
+    "valoare": 80
+  },
+  {
+    "tara": "BE",
+    "an": "2014",
+    "indicator": "SV",
+    "valoare": 80.6
+  },
+  {
+    "tara": "BE",
+    "an": "2015",
+    "indicator": "SV",
+    "valoare": 80.4
+  },
+  {
+    "tara": "BE",
+    "an": "2016",
+    "indicator": "SV",
+    "valoare": 80.8
+  },
+  {
+    "tara": "BE",
+    "an": "2017",
+    "indicator": "SV",
+    "valoare": 80.9
+  },
+  {
+    "tara": "BE",
+    "an": "2018",
+    "indicator": "SV",
+    "valoare": 81
+  },
+  {
+    "tara": "BE",
+    "an": "2019",
+    "indicator": "SV",
+    "valoare": 81.4
+  },
+  {
+    "tara": "BE",
+    "an": "2020",
+    "indicator": "SV",
+    "valoare": 80
+  },
+  {
+    "tara": "BE",
+    "an": "2021",
+    "indicator": "SV",
+    "valoare": 81.1
+  },
+  {
+    "tara": "BE",
+    "an": "2022",
+    "indicator": "SV",
+    "valoare": 81
+  },
+  {
+    "tara": "BE",
+    "an": "2023",
+    "indicator": "SV",
+    "valoare": 81.7
+  },
+  {
+    "tara": "BG",
+    "an": "2009",
+    "indicator": "SV",
+    "valoare": 73.4
+  },
+  {
+    "tara": "BG",
+    "an": "2010",
+    "indicator": "SV",
+    "valoare": 73.5
+  },
+  {
+    "tara": "BG",
+    "an": "2011",
+    "indicator": "SV",
+    "valoare": 73.9
+  },
+  {
+    "tara": "BG",
+    "an": "2012",
+    "indicator": "SV",
+    "valoare": 74
+  },
+  {
+    "tara": "BG",
+    "an": "2013",
+    "indicator": "SV",
+    "valoare": 74.5
+  },
+  {
+    "tara": "BG",
+    "an": "2014",
+    "indicator": "SV",
+    "valoare": 74.1
+  },
+  {
+    "tara": "BG",
+    "an": "2015",
+    "indicator": "SV",
+    "valoare": 74.1
+  },
+  {
+    "tara": "BG",
+    "an": "2016",
+    "indicator": "SV",
+    "valoare": 74.4
+  },
+  {
+    "tara": "BG",
+    "an": "2017",
+    "indicator": "SV",
+    "valoare": 74.3
+  },
+  {
+    "tara": "BG",
+    "an": "2018",
+    "indicator": "SV",
+    "valoare": 74.4
+  },
+  {
+    "tara": "BG",
+    "an": "2019",
+    "indicator": "SV",
+    "valoare": 74.6
+  },
+  {
+    "tara": "BG",
+    "an": "2020",
+    "indicator": "SV",
+    "valoare": 72.7
+  },
+  {
+    "tara": "BG",
+    "an": "2021",
+    "indicator": "SV",
+    "valoare": 70.6
+  },
+  {
+    "tara": "BG",
+    "an": "2022",
+    "indicator": "SV",
+    "valoare": 73.5
+  },
+  {
+    "tara": "BG",
+    "an": "2023",
+    "indicator": "SV",
+    "valoare": 75.1
+  },
+  {
+    "tara": "CZ",
+    "an": "2009",
+    "indicator": "SV",
+    "valoare": 76.6
+  },
+  {
+    "tara": "CZ",
+    "an": "2010",
+    "indicator": "SV",
+    "valoare": 76.9
+  },
+  {
+    "tara": "CZ",
+    "an": "2011",
+    "indicator": "SV",
+    "valoare": 77.2
+  },
+  {
+    "tara": "CZ",
+    "an": "2012",
+    "indicator": "SV",
+    "valoare": 77.4
+  },
+  {
+    "tara": "CZ",
+    "an": "2013",
+    "indicator": "SV",
+    "valoare": 77.5
+  },
+  {
+    "tara": "CZ",
+    "an": "2014",
+    "indicator": "SV",
+    "valoare": 78.1
+  },
+  {
+    "tara": "CZ",
+    "an": "2015",
+    "indicator": "SV",
+    "valoare": 77.9
+  },
+  {
+    "tara": "CZ",
+    "an": "2016",
+    "indicator": "SV",
+    "valoare": 78.4
+  },
+  {
+    "tara": "CZ",
+    "an": "2017",
+    "indicator": "SV",
+    "valoare": 78.3
+  },
+  {
+    "tara": "CZ",
+    "an": "2018",
+    "indicator": "SV",
+    "valoare": 78.3
+  },
+  {
+    "tara": "CZ",
+    "an": "2019",
+    "indicator": "SV",
+    "valoare": 78.5
+  },
+  {
+    "tara": "CZ",
+    "an": "2020",
+    "indicator": "SV",
+    "valoare": 77.4
+  },
+  {
+    "tara": "CZ",
+    "an": "2021",
+    "indicator": "SV",
+    "valoare": 76.4
+  },
+  {
+    "tara": "CZ",
+    "an": "2022",
+    "indicator": "SV",
+    "valoare": 78.2
+  },
+  {
+    "tara": "CZ",
+    "an": "2023",
+    "indicator": "SV",
+    "valoare": 79.1
+  },
+  {
+    "tara": "DK",
+    "an": "2009",
+    "indicator": "SV",
+    "valoare": 78.3
+  },
+  {
+    "tara": "DK",
+    "an": "2010",
+    "indicator": "SV",
+    "valoare": 78.6
+  },
+  {
+    "tara": "DK",
+    "an": "2011",
+    "indicator": "SV",
+    "valoare": 79.1
+  },
+  {
+    "tara": "DK",
+    "an": "2012",
+    "indicator": "SV",
+    "valoare": 79.4
+  },
+  {
+    "tara": "DK",
+    "an": "2013",
+    "indicator": "SV",
+    "valoare": 79.6
+  },
+  {
+    "tara": "DK",
+    "an": "2014",
+    "indicator": "SV",
+    "valoare": 80.1
+  },
+  {
+    "tara": "DK",
+    "an": "2015",
+    "indicator": "SV",
+    "valoare": 80.1
+  },
+  {
+    "tara": "DK",
+    "an": "2016",
+    "indicator": "SV",
+    "valoare": 80.2
+  },
+  {
+    "tara": "DK",
+    "an": "2017",
+    "indicator": "SV",
+    "valoare": 80.5
+  },
+  {
+    "tara": "DK",
+    "an": "2018",
+    "indicator": "SV",
+    "valoare": 80.3
+  },
+  {
+    "tara": "DK",
+    "an": "2019",
+    "indicator": "SV",
+    "valoare": 80.7
+  },
+  {
+    "tara": "DK",
+    "an": "2020",
+    "indicator": "SV",
+    "valoare": 80.9
+  },
+  {
+    "tara": "DK",
+    "an": "2021",
+    "indicator": "SV",
+    "valoare": 80.7
+  },
+  {
+    "tara": "DK",
+    "an": "2022",
+    "indicator": "SV",
+    "valoare": 80.6
+  },
+  {
+    "tara": "DK",
+    "an": "2023",
+    "indicator": "SV",
+    "valoare": 81.1
+  },
+  {
+    "tara": "DE",
+    "an": "2009",
+    "indicator": "SV",
+    "valoare": 79.6
+  },
+  {
+    "tara": "DE",
+    "an": "2010",
+    "indicator": "SV",
+    "valoare": 79.8
+  },
+  {
+    "tara": "DE",
+    "an": "2011",
+    "indicator": "SV",
+    "valoare": 79.9
+  },
+  {
+    "tara": "DE",
+    "an": "2012",
+    "indicator": "SV",
+    "valoare": 80
+  },
+  {
+    "tara": "DE",
+    "an": "2013",
+    "indicator": "SV",
+    "valoare": 79.9
+  },
+  {
+    "tara": "DE",
+    "an": "2014",
+    "indicator": "SV",
+    "valoare": 80.4
+  },
+  {
+    "tara": "DE",
+    "an": "2015",
+    "indicator": "SV",
+    "valoare": 80
+  },
+  {
+    "tara": "DE",
+    "an": "2016",
+    "indicator": "SV",
+    "valoare": 80.3
+  },
+  {
+    "tara": "DE",
+    "an": "2017",
+    "indicator": "SV",
+    "valoare": 80.3
+  },
+  {
+    "tara": "DE",
+    "an": "2018",
+    "indicator": "SV",
+    "valoare": 80.2
+  },
+  {
+    "tara": "DE",
+    "an": "2019",
+    "indicator": "SV",
+    "valoare": 80.6
+  },
+  {
+    "tara": "DE",
+    "an": "2020",
+    "indicator": "SV",
+    "valoare": 80.4
+  },
+  {
+    "tara": "DE",
+    "an": "2021",
+    "indicator": "SV",
+    "valoare": 80.1
+  },
+  {
+    "tara": "DE",
+    "an": "2022",
+    "indicator": "SV",
+    "valoare": 79.9
+  },
+  {
+    "tara": "DE",
+    "an": "2023",
+    "indicator": "SV",
+    "valoare": 80.3
+  },
+  {
+    "tara": "EE",
+    "an": "2009",
+    "indicator": "SV",
+    "valoare": 74.6
+  },
+  {
+    "tara": "EE",
+    "an": "2010",
+    "indicator": "SV",
+    "valoare": 75.3
+  },
+  {
+    "tara": "EE",
+    "an": "2011",
+    "indicator": "SV",
+    "valoare": 75.8
+  },
+  {
+    "tara": "EE",
+    "an": "2012",
+    "indicator": "SV",
+    "valoare": 76
+  },
+  {
+    "tara": "EE",
+    "an": "2013",
+    "indicator": "SV",
+    "valoare": 76.7
+  },
+  {
+    "tara": "EE",
+    "an": "2014",
+    "indicator": "SV",
+    "valoare": 76.6
+  },
+  {
+    "tara": "EE",
+    "an": "2015",
+    "indicator": "SV",
+    "valoare": 77.2
+  },
+  {
+    "tara": "EE",
+    "an": "2016",
+    "indicator": "SV",
+    "valoare": 77.2
+  },
+  {
+    "tara": "EE",
+    "an": "2017",
+    "indicator": "SV",
+    "valoare": 77.6
+  },
+  {
+    "tara": "EE",
+    "an": "2018",
+    "indicator": "SV",
+    "valoare": 77.7
+  },
+  {
+    "tara": "EE",
+    "an": "2019",
+    "indicator": "SV",
+    "valoare": 78.1
+  },
+  {
+    "tara": "EE",
+    "an": "2020",
+    "indicator": "SV",
+    "valoare": 78
+  },
+  {
+    "tara": "EE",
+    "an": "2021",
+    "indicator": "SV",
+    "valoare": 76.3
+  },
+  {
+    "tara": "EE",
+    "an": "2022",
+    "indicator": "SV",
+    "valoare": 77.3
+  },
+  {
+    "tara": "EE",
+    "an": "2023",
+    "indicator": "SV",
+    "valoare": 78.3
+  },
+  {
+    "tara": "IE",
+    "an": "2009",
+    "indicator": "SV",
+    "valoare": 79.5
+  },
+  {
+    "tara": "IE",
+    "an": "2010",
+    "indicator": "SV",
+    "valoare": 80.1
+  },
+  {
+    "tara": "IE",
+    "an": "2011",
+    "indicator": "SV",
+    "valoare": 80.1
+  },
+  {
+    "tara": "IE",
+    "an": "2012",
+    "indicator": "SV",
+    "valoare": 80.2
+  },
+  {
+    "tara": "IE",
+    "an": "2013",
+    "indicator": "SV",
+    "valoare": 80.3
+  },
+  {
+    "tara": "IE",
+    "an": "2014",
+    "indicator": "SV",
+    "valoare": 80.7
+  },
+  {
+    "tara": "IE",
+    "an": "2015",
+    "indicator": "SV",
+    "valoare": 80.8
+  },
+  {
+    "tara": "IE",
+    "an": "2016",
+    "indicator": "SV",
+    "valoare": 80.9
+  },
+  {
+    "tara": "IE",
+    "an": "2017",
+    "indicator": "SV",
+    "valoare": 81.5
+  },
+  {
+    "tara": "IE",
+    "an": "2018",
+    "indicator": "SV",
+    "valoare": 81.5
+  },
+  {
+    "tara": "IE",
+    "an": "2019",
+    "indicator": "SV",
+    "valoare": 82
+  },
+  {
+    "tara": "IE",
+    "an": "2020",
+    "indicator": "SV",
+    "valoare": 81.7
+  },
+  {
+    "tara": "IE",
+    "an": "2021",
+    "indicator": "SV",
+    "valoare": 81.6
+  },
+  {
+    "tara": "IE",
+    "an": "2022",
+    "indicator": "SV",
+    "valoare": 81.8
+  },
+  {
+    "tara": "IE",
+    "an": "2023",
+    "indicator": "SV",
+    "valoare": 82.1
+  },
+  {
+    "tara": "EL",
+    "an": "2009",
+    "indicator": "SV",
+    "valoare": 79.6
+  },
+  {
+    "tara": "EL",
+    "an": "2010",
+    "indicator": "SV",
+    "valoare": 79.9
+  },
+  {
+    "tara": "EL",
+    "an": "2011",
+    "indicator": "SV",
+    "valoare": 80
+  },
+  {
+    "tara": "EL",
+    "an": "2012",
+    "indicator": "SV",
+    "valoare": 79.9
+  },
+  {
+    "tara": "EL",
+    "an": "2013",
+    "indicator": "SV",
+    "valoare": 80.7
+  },
+  {
+    "tara": "EL",
+    "an": "2014",
+    "indicator": "SV",
+    "valoare": 80.8
+  },
+  {
+    "tara": "EL",
+    "an": "2015",
+    "indicator": "SV",
+    "valoare": 80.4
+  },
+  {
+    "tara": "EL",
+    "an": "2016",
+    "indicator": "SV",
+    "valoare": 80.8
+  },
+  {
+    "tara": "EL",
+    "an": "2017",
+    "indicator": "SV",
+    "valoare": 80.6
+  },
+  {
+    "tara": "EL",
+    "an": "2018",
+    "indicator": "SV",
+    "valoare": 81.1
+  },
+  {
+    "tara": "EL",
+    "an": "2019",
+    "indicator": "SV",
+    "valoare": 81
+  },
+  {
+    "tara": "EL",
+    "an": "2020",
+    "indicator": "SV",
+    "valoare": 80.6
+  },
+  {
+    "tara": "EL",
+    "an": "2021",
+    "indicator": "SV",
+    "valoare": 79.4
+  },
+  {
+    "tara": "EL",
+    "an": "2022",
+    "indicator": "SV",
+    "valoare": 80.1
+  },
+  {
+    "tara": "EL",
+    "an": "2023",
+    "indicator": "SV",
+    "valoare": 81.1
+  },
+  {
+    "tara": "ES",
+    "an": "2009",
+    "indicator": "SV",
+    "valoare": 81.2
+  },
+  {
+    "tara": "ES",
+    "an": "2010",
+    "indicator": "SV",
+    "valoare": 81.6
+  },
+  {
+    "tara": "ES",
+    "an": "2011",
+    "indicator": "SV",
+    "valoare": 81.8
+  },
+  {
+    "tara": "ES",
+    "an": "2012",
+    "indicator": "SV",
+    "valoare": 81.8
+  },
+  {
+    "tara": "ES",
+    "an": "2013",
+    "indicator": "SV",
+    "valoare": 82.4
+  },
+  {
+    "tara": "ES",
+    "an": "2014",
+    "indicator": "SV",
+    "valoare": 82.5
+  },
+  {
+    "tara": "ES",
+    "an": "2015",
+    "indicator": "SV",
+    "valoare": 82.2
+  },
+  {
+    "tara": "ES",
+    "an": "2016",
+    "indicator": "SV",
+    "valoare": 82.7
+  },
+  {
+    "tara": "ES",
+    "an": "2017",
+    "indicator": "SV",
+    "valoare": 82.6
+  },
+  {
+    "tara": "ES",
+    "an": "2018",
+    "indicator": "SV",
+    "valoare": 82.7
+  },
+  {
+    "tara": "ES",
+    "an": "2019",
+    "indicator": "SV",
+    "valoare": 83.2
+  },
+  {
+    "tara": "ES",
+    "an": "2020",
+    "indicator": "SV",
+    "valoare": 81.5
+  },
+  {
+    "tara": "ES",
+    "an": "2021",
+    "indicator": "SV",
+    "valoare": 82.5
+  },
+  {
+    "tara": "ES",
+    "an": "2022",
+    "indicator": "SV",
+    "valoare": 82.4
+  },
+  {
+    "tara": "ES",
+    "an": "2023",
+    "indicator": "SV",
+    "valoare": 83.2
+  },
+  {
+    "tara": "FR",
+    "an": "2009",
+    "indicator": "SV",
+    "valoare": 80.9
+  },
+  {
+    "tara": "FR",
+    "an": "2010",
+    "indicator": "SV",
+    "valoare": 81.1
+  },
+  {
+    "tara": "FR",
+    "an": "2011",
+    "indicator": "SV",
+    "valoare": 81.6
+  },
+  {
+    "tara": "FR",
+    "an": "2012",
+    "indicator": "SV",
+    "valoare": 81.4
+  },
+  {
+    "tara": "FR",
+    "an": "2013",
+    "indicator": "SV",
+    "valoare": 81.7
+  },
+  {
+    "tara": "FR",
+    "an": "2014",
+    "indicator": "SV",
+    "valoare": 82.2
+  },
+  {
+    "tara": "FR",
+    "an": "2015",
+    "indicator": "SV",
+    "valoare": 81.8
+  },
+  {
+    "tara": "FR",
+    "an": "2016",
+    "indicator": "SV",
+    "valoare": 82
+  },
+  {
+    "tara": "FR",
+    "an": "2017",
+    "indicator": "SV",
+    "valoare": 82.1
+  },
+  {
+    "tara": "FR",
+    "an": "2018",
+    "indicator": "SV",
+    "valoare": 82.2
+  },
+  {
+    "tara": "FR",
+    "an": "2019",
+    "indicator": "SV",
+    "valoare": 82.3
+  },
+  {
+    "tara": "FR",
+    "an": "2020",
+    "indicator": "SV",
+    "valoare": 81.6
+  },
+  {
+    "tara": "FR",
+    "an": "2021",
+    "indicator": "SV",
+    "valoare": 81.7
+  },
+  {
+    "tara": "FR",
+    "an": "2022",
+    "indicator": "SV",
+    "valoare": 81.6
+  },
+  {
+    "tara": "FR",
+    "an": "2023",
+    "indicator": "SV",
+    "valoare": 82.3
+  },
+  {
+    "tara": "HR",
+    "an": "2009",
+    "indicator": "SV",
+    "valoare": 75.7
+  },
+  {
+    "tara": "HR",
+    "an": "2010",
+    "indicator": "SV",
+    "valoare": 76.1
+  },
+  {
+    "tara": "HR",
+    "an": "2011",
+    "indicator": "SV",
+    "valoare": 76.5
+  },
+  {
+    "tara": "HR",
+    "an": "2012",
+    "indicator": "SV",
+    "valoare": 76.6
+  },
+  {
+    "tara": "HR",
+    "an": "2013",
+    "indicator": "SV",
+    "valoare": 77.1
+  },
+  {
+    "tara": "HR",
+    "an": "2014",
+    "indicator": "SV",
+    "valoare": 77.3
+  },
+  {
+    "tara": "HR",
+    "an": "2015",
+    "indicator": "SV",
+    "valoare": 76.8
+  },
+  {
+    "tara": "HR",
+    "an": "2016",
+    "indicator": "SV",
+    "valoare": 77.5
+  },
+  {
+    "tara": "HR",
+    "an": "2017",
+    "indicator": "SV",
+    "valoare": 77.3
+  },
+  {
+    "tara": "HR",
+    "an": "2018",
+    "indicator": "SV",
+    "valoare": 77.6
+  },
+  {
+    "tara": "HR",
+    "an": "2019",
+    "indicator": "SV",
+    "valoare": 77.9
+  },
+  {
+    "tara": "HR",
+    "an": "2020",
+    "indicator": "SV",
+    "valoare": 76.9
+  },
+  {
+    "tara": "HR",
+    "an": "2021",
+    "indicator": "SV",
+    "valoare": 75.9
+  },
+  {
+    "tara": "HR",
+    "an": "2022",
+    "indicator": "SV",
+    "valoare": 77
+  },
+  {
+    "tara": "HR",
+    "an": "2023",
+    "indicator": "SV",
+    "valoare": 77.9
+  },
+  {
+    "tara": "IT",
+    "an": "2009",
+    "indicator": "SV",
+    "valoare": 81.1
+  },
+  {
+    "tara": "IT",
+    "an": "2010",
+    "indicator": "SV",
+    "valoare": 81.5
+  },
+  {
+    "tara": "IT",
+    "an": "2011",
+    "indicator": "SV",
+    "valoare": 81.6
+  },
+  {
+    "tara": "IT",
+    "an": "2012",
+    "indicator": "SV",
+    "valoare": 81.6
+  },
+  {
+    "tara": "IT",
+    "an": "2013",
+    "indicator": "SV",
+    "valoare": 82.1
+  },
+  {
+    "tara": "IT",
+    "an": "2014",
+    "indicator": "SV",
+    "valoare": 82.5
+  },
+  {
+    "tara": "IT",
+    "an": "2015",
+    "indicator": "SV",
+    "valoare": 81.9
+  },
+  {
+    "tara": "IT",
+    "an": "2016",
+    "indicator": "SV",
+    "valoare": 82.6
+  },
+  {
+    "tara": "IT",
+    "an": "2017",
+    "indicator": "SV",
+    "valoare": 82.3
+  },
+  {
+    "tara": "IT",
+    "an": "2018",
+    "indicator": "SV",
+    "valoare": 82.7
+  },
+  {
+    "tara": "IT",
+    "an": "2019",
+    "indicator": "SV",
+    "valoare": 82.8
+  },
+  {
+    "tara": "IT",
+    "an": "2020",
+    "indicator": "SV",
+    "valoare": 81.5
+  },
+  {
+    "tara": "IT",
+    "an": "2021",
+    "indicator": "SV",
+    "valoare": 81.9
+  },
+  {
+    "tara": "IT",
+    "an": "2022",
+    "indicator": "SV",
+    "valoare": 82
+  },
+  {
+    "tara": "IT",
+    "an": "2023",
+    "indicator": "SV",
+    "valoare": 82.7
+  },
+  {
+    "tara": "CY",
+    "an": "2009",
+    "indicator": "SV",
+    "valoare": 80.2
+  },
+  {
+    "tara": "CY",
+    "an": "2010",
+    "indicator": "SV",
+    "valoare": 80.8
+  },
+  {
+    "tara": "CY",
+    "an": "2011",
+    "indicator": "SV",
+    "valoare": 80.5
+  },
+  {
+    "tara": "CY",
+    "an": "2012",
+    "indicator": "SV",
+    "valoare": 80.4
+  },
+  {
+    "tara": "CY",
+    "an": "2013",
+    "indicator": "SV",
+    "valoare": 81.7
+  },
+  {
+    "tara": "CY",
+    "an": "2014",
+    "indicator": "SV",
+    "valoare": 81.5
+  },
+  {
+    "tara": "CY",
+    "an": "2015",
+    "indicator": "SV",
+    "valoare": 81
+  },
+  {
+    "tara": "CY",
+    "an": "2016",
+    "indicator": "SV",
+    "valoare": 81.9
+  },
+  {
+    "tara": "CY",
+    "an": "2017",
+    "indicator": "SV",
+    "valoare": 81.3
+  },
+  {
+    "tara": "CY",
+    "an": "2018",
+    "indicator": "SV",
+    "valoare": 82.1
+  },
+  {
+    "tara": "CY",
+    "an": "2019",
+    "indicator": "SV",
+    "valoare": 81.6
+  },
+  {
+    "tara": "CY",
+    "an": "2020",
+    "indicator": "SV",
+    "valoare": 81.5
+  },
+  {
+    "tara": "CY",
+    "an": "2021",
+    "indicator": "SV",
+    "valoare": 80.5
+  },
+  {
+    "tara": "CY",
+    "an": "2022",
+    "indicator": "SV",
+    "valoare": 80.8
+  },
+  {
+    "tara": "CY",
+    "an": "2023",
+    "indicator": "SV",
+    "valoare": 82.3
+  },
+  {
+    "tara": "LV",
+    "an": "2009",
+    "indicator": "SV",
+    "valoare": 72.3
+  },
+  {
+    "tara": "LV",
+    "an": "2010",
+    "indicator": "SV",
+    "valoare": 72.5
+  },
+  {
+    "tara": "LV",
+    "an": "2011",
+    "indicator": "SV",
+    "valoare": 73.4
+  },
+  {
+    "tara": "LV",
+    "an": "2012",
+    "indicator": "SV",
+    "valoare": 73.6
+  },
+  {
+    "tara": "LV",
+    "an": "2013",
+    "indicator": "SV",
+    "valoare": 73.7
+  },
+  {
+    "tara": "LV",
+    "an": "2014",
+    "indicator": "SV",
+    "valoare": 73.7
+  },
+  {
+    "tara": "LV",
+    "an": "2015",
+    "indicator": "SV",
+    "valoare": 74.1
+  },
+  {
+    "tara": "LV",
+    "an": "2016",
+    "indicator": "SV",
+    "valoare": 74.1
+  },
+  {
+    "tara": "LV",
+    "an": "2017",
+    "indicator": "SV",
+    "valoare": 74.2
+  },
+  {
+    "tara": "LV",
+    "an": "2018",
+    "indicator": "SV",
+    "valoare": 74.3
+  },
+  {
+    "tara": "LV",
+    "an": "2019",
+    "indicator": "SV",
+    "valoare": 75
+  },
+  {
+    "tara": "LV",
+    "an": "2020",
+    "indicator": "SV",
+    "valoare": 74.7
+  },
+  {
+    "tara": "LV",
+    "an": "2021",
+    "indicator": "SV",
+    "valoare": 72.3
+  },
+  {
+    "tara": "LV",
+    "an": "2022",
+    "indicator": "SV",
+    "valoare": 73.6
+  },
+  {
+    "tara": "LV",
+    "an": "2023",
+    "indicator": "SV",
+    "valoare": 74.8
+  },
+  {
+    "tara": "LT",
+    "an": "2009",
+    "indicator": "SV",
+    "valoare": 72.4
+  },
+  {
+    "tara": "LT",
+    "an": "2010",
+    "indicator": "SV",
+    "valoare": 72.6
+  },
+  {
+    "tara": "LT",
+    "an": "2011",
+    "indicator": "SV",
+    "valoare": 73.1
+  },
+  {
+    "tara": "LT",
+    "an": "2012",
+    "indicator": "SV",
+    "valoare": 73.4
+  },
+  {
+    "tara": "LT",
+    "an": "2013",
+    "indicator": "SV",
+    "valoare": 73.4
+  },
+  {
+    "tara": "LT",
+    "an": "2014",
+    "indicator": "SV",
+    "valoare": 74
+  },
+  {
+    "tara": "LT",
+    "an": "2015",
+    "indicator": "SV",
+    "valoare": 73.9
+  },
+  {
+    "tara": "LT",
+    "an": "2016",
+    "indicator": "SV",
+    "valoare": 74.3
+  },
+  {
+    "tara": "LT",
+    "an": "2017",
+    "indicator": "SV",
+    "valoare": 75
+  },
+  {
+    "tara": "LT",
+    "an": "2018",
+    "indicator": "SV",
+    "valoare": 75.3
+  },
+  {
+    "tara": "LT",
+    "an": "2019",
+    "indicator": "SV",
+    "valoare": 75.8
+  },
+  {
+    "tara": "LT",
+    "an": "2020",
+    "indicator": "SV",
+    "valoare": 74.4
+  },
+  {
+    "tara": "LT",
+    "an": "2021",
+    "indicator": "SV",
+    "valoare": 73.4
+  },
+  {
+    "tara": "LT",
+    "an": "2022",
+    "indicator": "SV",
+    "valoare": 75.1
+  },
+  {
+    "tara": "LT",
+    "an": "2023",
+    "indicator": "SV",
+    "valoare": 76.8
+  },
+  {
+    "tara": "LU",
+    "an": "2009",
+    "indicator": "SV",
+    "valoare": 80
+  },
+  {
+    "tara": "LU",
+    "an": "2010",
+    "indicator": "SV",
+    "valoare": 80.1
+  },
+  {
+    "tara": "LU",
+    "an": "2011",
+    "indicator": "SV",
+    "valoare": 80.4
+  },
+  {
+    "tara": "LU",
+    "an": "2012",
+    "indicator": "SV",
+    "valoare": 80.7
+  },
+  {
+    "tara": "LU",
+    "an": "2013",
+    "indicator": "SV",
+    "valoare": 81.2
+  },
+  {
+    "tara": "LU",
+    "an": "2014",
+    "indicator": "SV",
+    "valoare": 81.5
+  },
+  {
+    "tara": "LU",
+    "an": "2015",
+    "indicator": "SV",
+    "valoare": 81.6
+  },
+  {
+    "tara": "LU",
+    "an": "2016",
+    "indicator": "SV",
+    "valoare": 82
+  },
+  {
+    "tara": "LU",
+    "an": "2017",
+    "indicator": "SV",
+    "valoare": 81.4
+  },
+  {
+    "tara": "LU",
+    "an": "2018",
+    "indicator": "SV",
+    "valoare": 81.7
+  },
+  {
+    "tara": "LU",
+    "an": "2019",
+    "indicator": "SV",
+    "valoare": 82.1
+  },
+  {
+    "tara": "LU",
+    "an": "2020",
+    "indicator": "SV",
+    "valoare": 81.5
+  },
+  {
+    "tara": "LU",
+    "an": "2021",
+    "indicator": "SV",
+    "valoare": 81.9
+  },
+  {
+    "tara": "LU",
+    "an": "2022",
+    "indicator": "SV",
+    "valoare": 82.3
+  },
+  {
+    "tara": "LU",
+    "an": "2023",
+    "indicator": "SV",
+    "valoare": 82.7
+  },
+  {
+    "tara": "HU",
+    "an": "2009",
+    "indicator": "SV",
+    "valoare": 73.8
+  },
+  {
+    "tara": "HU",
+    "an": "2010",
+    "indicator": "SV",
+    "valoare": 74.1
+  },
+  {
+    "tara": "HU",
+    "an": "2011",
+    "indicator": "SV",
+    "valoare": 74.5
+  },
+  {
+    "tara": "HU",
+    "an": "2012",
+    "indicator": "SV",
+    "valoare": 74.6
+  },
+  {
+    "tara": "HU",
+    "an": "2013",
+    "indicator": "SV",
+    "valoare": 75.2
+  },
+  {
+    "tara": "HU",
+    "an": "2014",
+    "indicator": "SV",
+    "valoare": 75.3
+  },
+  {
+    "tara": "HU",
+    "an": "2015",
+    "indicator": "SV",
+    "valoare": 75
+  },
+  {
+    "tara": "HU",
+    "an": "2016",
+    "indicator": "SV",
+    "valoare": 75.5
+  },
+  {
+    "tara": "HU",
+    "an": "2017",
+    "indicator": "SV",
+    "valoare": 75.3
+  },
+  {
+    "tara": "HU",
+    "an": "2018",
+    "indicator": "SV",
+    "valoare": 75.5
+  },
+  {
+    "tara": "HU",
+    "an": "2019",
+    "indicator": "SV",
+    "valoare": 75.8
+  },
+  {
+    "tara": "HU",
+    "an": "2020",
+    "indicator": "SV",
+    "valoare": 74.8
+  },
+  {
+    "tara": "HU",
+    "an": "2021",
+    "indicator": "SV",
+    "valoare": 73.4
+  },
+  {
+    "tara": "HU",
+    "an": "2022",
+    "indicator": "SV",
+    "valoare": 75.3
+  },
+  {
+    "tara": "HU",
+    "an": "2023",
+    "indicator": "SV",
+    "valoare": 76
+  },
+  {
+    "tara": "MT",
+    "an": "2009",
+    "indicator": "SV",
+    "valoare": 79.8
+  },
+  {
+    "tara": "MT",
+    "an": "2010",
+    "indicator": "SV",
+    "valoare": 80.9
+  },
+  {
+    "tara": "MT",
+    "an": "2011",
+    "indicator": "SV",
+    "valoare": 80.4
+  },
+  {
+    "tara": "MT",
+    "an": "2013",
+    "indicator": "SV",
+    "valoare": 81.4
+  },
+  {
+    "tara": "MT",
+    "an": "2014",
+    "indicator": "SV",
+    "valoare": 81.4
+  },
+  {
+    "tara": "MT",
+    "an": "2015",
+    "indicator": "SV",
+    "valoare": 81.4
+  },
+  {
+    "tara": "MT",
+    "an": "2016",
+    "indicator": "SV",
+    "valoare": 82
+  },
+  {
+    "tara": "MT",
+    "an": "2017",
+    "indicator": "SV",
+    "valoare": 81.8
+  },
+  {
+    "tara": "MT",
+    "an": "2018",
+    "indicator": "SV",
+    "valoare": 81.8
+  },
+  {
+    "tara": "MT",
+    "an": "2019",
+    "indicator": "SV",
+    "valoare": 82.3
+  },
+  {
+    "tara": "MT",
+    "an": "2020",
+    "indicator": "SV",
+    "valoare": 81.4
+  },
+  {
+    "tara": "MT",
+    "an": "2021",
+    "indicator": "SV",
+    "valoare": 81.6
+  },
+  {
+    "tara": "MT",
+    "an": "2022",
+    "indicator": "SV",
+    "valoare": 81.8
+  },
+  {
+    "tara": "MT",
+    "an": "2023",
+    "indicator": "SV",
+    "valoare": 82.7
+  },
+  {
+    "tara": "NL",
+    "an": "2009",
+    "indicator": "SV",
+    "valoare": 80.2
+  },
+  {
+    "tara": "NL",
+    "an": "2010",
+    "indicator": "SV",
+    "valoare": 80.3
+  },
+  {
+    "tara": "NL",
+    "an": "2011",
+    "indicator": "SV",
+    "valoare": 80.6
+  },
+  {
+    "tara": "NL",
+    "an": "2012",
+    "indicator": "SV",
+    "valoare": 80.5
+  },
+  {
+    "tara": "NL",
+    "an": "2013",
+    "indicator": "SV",
+    "valoare": 80.7
+  },
+  {
+    "tara": "NL",
+    "an": "2014",
+    "indicator": "SV",
+    "valoare": 81.1
+  },
+  {
+    "tara": "NL",
+    "an": "2015",
+    "indicator": "SV",
+    "valoare": 80.9
+  },
+  {
+    "tara": "NL",
+    "an": "2016",
+    "indicator": "SV",
+    "valoare": 81
+  },
+  {
+    "tara": "NL",
+    "an": "2017",
+    "indicator": "SV",
+    "valoare": 81.1
+  },
+  {
+    "tara": "NL",
+    "an": "2018",
+    "indicator": "SV",
+    "valoare": 81.2
+  },
+  {
+    "tara": "NL",
+    "an": "2019",
+    "indicator": "SV",
+    "valoare": 81.5
+  },
+  {
+    "tara": "NL",
+    "an": "2020",
+    "indicator": "SV",
+    "valoare": 80.7
+  },
+  {
+    "tara": "NL",
+    "an": "2021",
+    "indicator": "SV",
+    "valoare": 80.7
+  },
+  {
+    "tara": "NL",
+    "an": "2022",
+    "indicator": "SV",
+    "valoare": 80.9
+  },
+  {
+    "tara": "NL",
+    "an": "2023",
+    "indicator": "SV",
+    "valoare": 81.2
+  },
+  {
+    "tara": "AT",
+    "an": "2009",
+    "indicator": "SV",
+    "valoare": 79.8
+  },
+  {
+    "tara": "AT",
+    "an": "2010",
+    "indicator": "SV",
+    "valoare": 80.1
+  },
+  {
+    "tara": "AT",
+    "an": "2011",
+    "indicator": "SV",
+    "valoare": 80.4
+  },
+  {
+    "tara": "AT",
+    "an": "2012",
+    "indicator": "SV",
+    "valoare": 80.3
+  },
+  {
+    "tara": "AT",
+    "an": "2013",
+    "indicator": "SV",
+    "valoare": 80.5
+  },
+  {
+    "tara": "AT",
+    "an": "2014",
+    "indicator": "SV",
+    "valoare": 80.9
+  },
+  {
+    "tara": "AT",
+    "an": "2015",
+    "indicator": "SV",
+    "valoare": 80.6
+  },
+  {
+    "tara": "AT",
+    "an": "2016",
+    "indicator": "SV",
+    "valoare": 81
+  },
+  {
+    "tara": "AT",
+    "an": "2017",
+    "indicator": "SV",
+    "valoare": 81
+  },
+  {
+    "tara": "AT",
+    "an": "2018",
+    "indicator": "SV",
+    "valoare": 81
+  },
+  {
+    "tara": "AT",
+    "an": "2019",
+    "indicator": "SV",
+    "valoare": 81.2
+  },
+  {
+    "tara": "AT",
+    "an": "2020",
+    "indicator": "SV",
+    "valoare": 80.6
+  },
+  {
+    "tara": "AT",
+    "an": "2021",
+    "indicator": "SV",
+    "valoare": 80.5
+  },
+  {
+    "tara": "AT",
+    "an": "2022",
+    "indicator": "SV",
+    "valoare": 80.6
+  },
+  {
+    "tara": "AT",
+    "an": "2023",
+    "indicator": "SV",
+    "valoare": 81.1
+  },
+  {
+    "tara": "PL",
+    "an": "2009",
+    "indicator": "SV",
+    "valoare": 75.3
+  },
+  {
+    "tara": "PL",
+    "an": "2010",
+    "indicator": "SV",
+    "valoare": 75.8
+  },
+  {
+    "tara": "PL",
+    "an": "2011",
+    "indicator": "SV",
+    "valoare": 76.2
+  },
+  {
+    "tara": "PL",
+    "an": "2012",
+    "indicator": "SV",
+    "valoare": 76.2
+  },
+  {
+    "tara": "PL",
+    "an": "2013",
+    "indicator": "SV",
+    "valoare": 76.5
+  },
+  {
+    "tara": "PL",
+    "an": "2014",
+    "indicator": "SV",
+    "valoare": 77.1
+  },
+  {
+    "tara": "PL",
+    "an": "2015",
+    "indicator": "SV",
+    "valoare": 76.9
+  },
+  {
+    "tara": "PL",
+    "an": "2016",
+    "indicator": "SV",
+    "valoare": 77.3
+  },
+  {
+    "tara": "PL",
+    "an": "2017",
+    "indicator": "SV",
+    "valoare": 77.2
+  },
+  {
+    "tara": "PL",
+    "an": "2018",
+    "indicator": "SV",
+    "valoare": 77
+  },
+  {
+    "tara": "PL",
+    "an": "2019",
+    "indicator": "SV",
+    "valoare": 77.3
+  },
+  {
+    "tara": "PL",
+    "an": "2020",
+    "indicator": "SV",
+    "valoare": 75.7
+  },
+  {
+    "tara": "PL",
+    "an": "2021",
+    "indicator": "SV",
+    "valoare": 74.7
+  },
+  {
+    "tara": "PL",
+    "an": "2022",
+    "indicator": "SV",
+    "valoare": 76.5
+  },
+  {
+    "tara": "PL",
+    "an": "2023",
+    "indicator": "SV",
+    "valoare": 77.7
+  },
+  {
+    "tara": "PT",
+    "an": "2009",
+    "indicator": "SV",
+    "valoare": 79
+  },
+  {
+    "tara": "PT",
+    "an": "2010",
+    "indicator": "SV",
+    "valoare": 79.3
+  },
+  {
+    "tara": "PT",
+    "an": "2011",
+    "indicator": "SV",
+    "valoare": 79.9
+  },
+  {
+    "tara": "PT",
+    "an": "2012",
+    "indicator": "SV",
+    "valoare": 79.8
+  },
+  {
+    "tara": "PT",
+    "an": "2013",
+    "indicator": "SV",
+    "valoare": 80.1
+  },
+  {
+    "tara": "PT",
+    "an": "2014",
+    "indicator": "SV",
+    "valoare": 80.6
+  },
+  {
+    "tara": "PT",
+    "an": "2015",
+    "indicator": "SV",
+    "valoare": 80.5
+  },
+  {
+    "tara": "PT",
+    "an": "2016",
+    "indicator": "SV",
+    "valoare": 80.6
+  },
+  {
+    "tara": "PT",
+    "an": "2017",
+    "indicator": "SV",
+    "valoare": 80.8
+  },
+  {
+    "tara": "PT",
+    "an": "2018",
+    "indicator": "SV",
+    "valoare": 80.8
+  },
+  {
+    "tara": "PT",
+    "an": "2019",
+    "indicator": "SV",
+    "valoare": 81.1
+  },
+  {
+    "tara": "PT",
+    "an": "2020",
+    "indicator": "SV",
+    "valoare": 80.7
+  },
+  {
+    "tara": "PT",
+    "an": "2021",
+    "indicator": "SV",
+    "valoare": 80.7
+  },
+  {
+    "tara": "PT",
+    "an": "2022",
+    "indicator": "SV",
+    "valoare": 81
+  },
+  {
+    "tara": "PT",
+    "an": "2023",
+    "indicator": "SV",
+    "valoare": 81.7
+  },
+  {
+    "tara": "RO",
+    "an": "2009",
+    "indicator": "SV",
+    "valoare": 73.5
+  },
+  {
+    "tara": "RO",
+    "an": "2010",
+    "indicator": "SV",
+    "valoare": 73.5
+  },
+  {
+    "tara": "RO",
+    "an": "2011",
+    "indicator": "SV",
+    "valoare": 74.2
+  },
+  {
+    "tara": "RO",
+    "an": "2012",
+    "indicator": "SV",
+    "valoare": 74.2
+  },
+  {
+    "tara": "RO",
+    "an": "2013",
+    "indicator": "SV",
+    "valoare": 74.8
+  },
+  {
+    "tara": "RO",
+    "an": "2014",
+    "indicator": "SV",
+    "valoare": 74.6
+  },
+  {
+    "tara": "RO",
+    "an": "2015",
+    "indicator": "SV",
+    "valoare": 74.5
+  },
+  {
+    "tara": "RO",
+    "an": "2016",
+    "indicator": "SV",
+    "valoare": 74.8
+  },
+  {
+    "tara": "RO",
+    "an": "2017",
+    "indicator": "SV",
+    "valoare": 74.7
+  },
+  {
+    "tara": "RO",
+    "an": "2018",
+    "indicator": "SV",
+    "valoare": 74.8
+  },
+  {
+    "tara": "RO",
+    "an": "2019",
+    "indicator": "SV",
+    "valoare": 75
+  },
+  {
+    "tara": "RO",
+    "an": "2020",
+    "indicator": "SV",
+    "valoare": 73.6
+  },
+  {
+    "tara": "RO",
+    "an": "2021",
+    "indicator": "SV",
+    "valoare": 72.2
+  },
+  {
+    "tara": "RO",
+    "an": "2022",
+    "indicator": "SV",
+    "valoare": 74.6
+  },
+  {
+    "tara": "RO",
+    "an": "2023",
+    "indicator": "SV",
+    "valoare": 75.9
+  },
+  {
+    "tara": "SI",
+    "an": "2009",
+    "indicator": "SV",
+    "valoare": 78.5
+  },
+  {
+    "tara": "SI",
+    "an": "2010",
+    "indicator": "SV",
+    "valoare": 79
+  },
+  {
+    "tara": "SI",
+    "an": "2011",
+    "indicator": "SV",
+    "valoare": 79.4
+  },
+  {
+    "tara": "SI",
+    "an": "2012",
+    "indicator": "SV",
+    "valoare": 79.4
+  },
+  {
+    "tara": "SI",
+    "an": "2013",
+    "indicator": "SV",
+    "valoare": 79.7
+  },
+  {
+    "tara": "SI",
+    "an": "2014",
+    "indicator": "SV",
+    "valoare": 80.4
+  },
+  {
+    "tara": "SI",
+    "an": "2015",
+    "indicator": "SV",
+    "valoare": 80
+  },
+  {
+    "tara": "SI",
+    "an": "2016",
+    "indicator": "SV",
+    "valoare": 80.4
+  },
+  {
+    "tara": "SI",
+    "an": "2017",
+    "indicator": "SV",
+    "valoare": 80.4
+  },
+  {
+    "tara": "SI",
+    "an": "2018",
+    "indicator": "SV",
+    "valoare": 80.6
+  },
+  {
+    "tara": "SI",
+    "an": "2019",
+    "indicator": "SV",
+    "valoare": 80.8
+  },
+  {
+    "tara": "SI",
+    "an": "2020",
+    "indicator": "SV",
+    "valoare": 79.7
+  },
+  {
+    "tara": "SI",
+    "an": "2021",
+    "indicator": "SV",
+    "valoare": 79.9
+  },
+  {
+    "tara": "SI",
+    "an": "2022",
+    "indicator": "SV",
+    "valoare": 80.5
+  },
+  {
+    "tara": "SI",
+    "an": "2023",
+    "indicator": "SV",
+    "valoare": 81.2
+  },
+  {
+    "tara": "SK",
+    "an": "2009",
+    "indicator": "SV",
+    "valoare": 74.8
+  },
+  {
+    "tara": "SK",
+    "an": "2010",
+    "indicator": "SV",
+    "valoare": 75
+  },
+  {
+    "tara": "SK",
+    "an": "2011",
+    "indicator": "SV",
+    "valoare": 75.5
+  },
+  {
+    "tara": "SK",
+    "an": "2012",
+    "indicator": "SV",
+    "valoare": 75.7
+  },
+  {
+    "tara": "SK",
+    "an": "2013",
+    "indicator": "SV",
+    "valoare": 76
+  },
+  {
+    "tara": "SK",
+    "an": "2014",
+    "indicator": "SV",
+    "valoare": 76.4
+  },
+  {
+    "tara": "SK",
+    "an": "2015",
+    "indicator": "SV",
+    "valoare": 76.1
+  },
+  {
+    "tara": "SK",
+    "an": "2016",
+    "indicator": "SV",
+    "valoare": 76.7
+  },
+  {
+    "tara": "SK",
+    "an": "2017",
+    "indicator": "SV",
+    "valoare": 76.7
+  },
+  {
+    "tara": "SK",
+    "an": "2018",
+    "indicator": "SV",
+    "valoare": 76.8
+  },
+  {
+    "tara": "SK",
+    "an": "2019",
+    "indicator": "SV",
+    "valoare": 77.2
+  },
+  {
+    "tara": "SK",
+    "an": "2020",
+    "indicator": "SV",
+    "valoare": 76.4
+  },
+  {
+    "tara": "SK",
+    "an": "2021",
+    "indicator": "SV",
+    "valoare": 74
+  },
+  {
+    "tara": "SK",
+    "an": "2022",
+    "indicator": "SV",
+    "valoare": 76.4
+  },
+  {
+    "tara": "SK",
+    "an": "2023",
+    "indicator": "SV",
+    "valoare": 77.6
+  },
+  {
+    "tara": "FI",
+    "an": "2009",
+    "indicator": "SV",
+    "valoare": 79.3
+  },
+  {
+    "tara": "FI",
+    "an": "2010",
+    "indicator": "SV",
+    "valoare": 79.4
+  },
+  {
+    "tara": "FI",
+    "an": "2011",
+    "indicator": "SV",
+    "valoare": 79.8
+  },
+  {
+    "tara": "FI",
+    "an": "2012",
+    "indicator": "SV",
+    "valoare": 79.9
+  },
+  {
+    "tara": "FI",
+    "an": "2013",
+    "indicator": "SV",
+    "valoare": 80.3
+  },
+  {
+    "tara": "FI",
+    "an": "2014",
+    "indicator": "SV",
+    "valoare": 80.5
+  },
+  {
+    "tara": "FI",
+    "an": "2015",
+    "indicator": "SV",
+    "valoare": 80.7
+  },
+  {
+    "tara": "FI",
+    "an": "2016",
+    "indicator": "SV",
+    "valoare": 80.6
+  },
+  {
+    "tara": "FI",
+    "an": "2017",
+    "indicator": "SV",
+    "valoare": 80.9
+  },
+  {
+    "tara": "FI",
+    "an": "2018",
+    "indicator": "SV",
+    "valoare": 81
+  },
+  {
+    "tara": "FI",
+    "an": "2019",
+    "indicator": "SV",
+    "valoare": 81.2
+  },
+  {
+    "tara": "FI",
+    "an": "2020",
+    "indicator": "SV",
+    "valoare": 81.2
+  },
+  {
+    "tara": "FI",
+    "an": "2021",
+    "indicator": "SV",
+    "valoare": 81.1
+  },
+  {
+    "tara": "FI",
+    "an": "2022",
+    "indicator": "SV",
+    "valoare": 80.4
+  },
+  {
+    "tara": "FI",
+    "an": "2023",
+    "indicator": "SV",
+    "valoare": 80.8
+  },
+  {
+    "tara": "SE",
+    "an": "2009",
+    "indicator": "SV",
+    "valoare": 80.7
+  },
+  {
+    "tara": "SE",
+    "an": "2010",
+    "indicator": "SV",
+    "valoare": 80.9
+  },
+  {
+    "tara": "SE",
+    "an": "2011",
+    "indicator": "SV",
+    "valoare": 81
+  },
+  {
+    "tara": "SE",
+    "an": "2012",
+    "indicator": "SV",
+    "valoare": 81
+  },
+  {
+    "tara": "SE",
+    "an": "2013",
+    "indicator": "SV",
+    "valoare": 81.2
+  },
+  {
+    "tara": "SE",
+    "an": "2014",
+    "indicator": "SV",
+    "valoare": 81.5
+  },
+  {
+    "tara": "SE",
+    "an": "2015",
+    "indicator": "SV",
+    "valoare": 81.4
+  },
+  {
+    "tara": "SE",
+    "an": "2016",
+    "indicator": "SV",
+    "valoare": 81.6
+  },
+  {
+    "tara": "SE",
+    "an": "2017",
+    "indicator": "SV",
+    "valoare": 81.7
+  },
+  {
+    "tara": "SE",
+    "an": "2018",
+    "indicator": "SV",
+    "valoare": 81.7
+  },
+  {
+    "tara": "SE",
+    "an": "2019",
+    "indicator": "SV",
+    "valoare": 82.3
+  },
+  {
+    "tara": "SE",
+    "an": "2020",
+    "indicator": "SV",
+    "valoare": 81.6
+  },
+  {
+    "tara": "SE",
+    "an": "2021",
+    "indicator": "SV",
+    "valoare": 82.3
+  },
+  {
+    "tara": "SE",
+    "an": "2022",
+    "indicator": "SV",
+    "valoare": 82.3
+  },
+  {
+    "tara": "SE",
+    "an": "2023",
+    "indicator": "SV",
+    "valoare": 82.5
+  },
+  {
+    "tara": "BE",
+    "an": "2009",
+    "indicator": "POP",
+    "valoare": 10753080
+  },
+  {
+    "tara": "BE",
+    "an": "2010",
+    "indicator": "POP",
+    "valoare": 10839905
+  },
+  {
+    "tara": "BE",
+    "an": "2011",
+    "indicator": "POP",
+    "valoare": 11000638
+  },
+  {
+    "tara": "BE",
+    "an": "2012",
+    "indicator": "POP",
+    "valoare": 11075889
+  },
+  {
+    "tara": "BE",
+    "an": "2013",
+    "indicator": "POP",
+    "valoare": 11137974
+  },
+  {
+    "tara": "BE",
+    "an": "2014",
+    "indicator": "POP",
+    "valoare": 11180840
+  },
+  {
+    "tara": "BE",
+    "an": "2015",
+    "indicator": "POP",
+    "valoare": 11237274
+  },
+  {
+    "tara": "BE",
+    "an": "2016",
+    "indicator": "POP",
+    "valoare": 11311117
+  },
+  {
+    "tara": "BE",
+    "an": "2017",
+    "indicator": "POP",
+    "valoare": 11351727
+  },
+  {
+    "tara": "BE",
+    "an": "2018",
+    "indicator": "POP",
+    "valoare": 11398589
+  },
+  {
+    "tara": "BE",
+    "an": "2019",
+    "indicator": "POP",
+    "valoare": 11455519
+  },
+  {
+    "tara": "BE",
+    "an": "2020",
+    "indicator": "POP",
+    "valoare": 11522440
+  },
+  {
+    "tara": "BE",
+    "an": "2021",
+    "indicator": "POP",
+    "valoare": 11554767
+  },
+  {
+    "tara": "BE",
+    "an": "2022",
+    "indicator": "POP",
+    "valoare": 11617623
+  },
+  {
+    "tara": "BE",
+    "an": "2023",
+    "indicator": "POP",
+    "valoare": 11742796
+  },
+  {
+    "tara": "BG",
+    "an": "2009",
+    "indicator": "POP",
+    "valoare": 7467119
+  },
+  {
+    "tara": "BG",
+    "an": "2010",
+    "indicator": "POP",
+    "valoare": 7421766
+  },
+  {
+    "tara": "BG",
+    "an": "2011",
+    "indicator": "POP",
+    "valoare": 7369431
+  },
+  {
+    "tara": "BG",
+    "an": "2012",
+    "indicator": "POP",
+    "valoare": 7327224
+  },
+  {
+    "tara": "BG",
+    "an": "2013",
+    "indicator": "POP",
+    "valoare": 7202556
+  },
+  {
+    "tara": "BG",
+    "an": "2014",
+    "indicator": "POP",
+    "valoare": 7117453
+  },
+  {
+    "tara": "BG",
+    "an": "2015",
+    "indicator": "POP",
+    "valoare": 7029690
+  },
+  {
+    "tara": "BG",
+    "an": "2016",
+    "indicator": "POP",
+    "valoare": 6938759
+  },
+  {
+    "tara": "BG",
+    "an": "2017",
+    "indicator": "POP",
+    "valoare": 6849518
+  },
+  {
+    "tara": "BG",
+    "an": "2018",
+    "indicator": "POP",
+    "valoare": 6757418
+  },
+  {
+    "tara": "BG",
+    "an": "2019",
+    "indicator": "POP",
+    "valoare": 6664177
+  },
+  {
+    "tara": "BG",
+    "an": "2020",
+    "indicator": "POP",
+    "valoare": 6569275
+  },
+  {
+    "tara": "BG",
+    "an": "2021",
+    "indicator": "POP",
+    "valoare": 6532117
+  },
+  {
+    "tara": "BG",
+    "an": "2022",
+    "indicator": "POP",
+    "valoare": 6482484
+  },
+  {
+    "tara": "BG",
+    "an": "2023",
+    "indicator": "POP",
+    "valoare": 6447710
+  },
+  {
+    "tara": "CZ",
+    "an": "2009",
+    "indicator": "POP",
+    "valoare": 10425783
+  },
+  {
+    "tara": "CZ",
+    "an": "2010",
+    "indicator": "POP",
+    "valoare": 10462088
+  },
+  {
+    "tara": "CZ",
+    "an": "2011",
+    "indicator": "POP",
+    "valoare": 10486731
+  },
+  {
+    "tara": "CZ",
+    "an": "2012",
+    "indicator": "POP",
+    "valoare": 10505445
+  },
+  {
+    "tara": "CZ",
+    "an": "2013",
+    "indicator": "POP",
+    "valoare": 10516125
+  },
+  {
+    "tara": "CZ",
+    "an": "2014",
+    "indicator": "POP",
+    "valoare": 10512419
+  },
+  {
+    "tara": "CZ",
+    "an": "2015",
+    "indicator": "POP",
+    "valoare": 10538275
+  },
+  {
+    "tara": "CZ",
+    "an": "2016",
+    "indicator": "POP",
+    "valoare": 10553843
+  },
+  {
+    "tara": "CZ",
+    "an": "2017",
+    "indicator": "POP",
+    "valoare": 10578820
+  },
+  {
+    "tara": "CZ",
+    "an": "2018",
+    "indicator": "POP",
+    "valoare": 10610055
+  },
+  {
+    "tara": "CZ",
+    "an": "2019",
+    "indicator": "POP",
+    "valoare": 10649800
+  },
+  {
+    "tara": "CZ",
+    "an": "2020",
+    "indicator": "POP",
+    "valoare": 10693939
+  },
+  {
+    "tara": "CZ",
+    "an": "2021",
+    "indicator": "POP",
+    "valoare": 10494836
+  },
+  {
+    "tara": "CZ",
+    "an": "2022",
+    "indicator": "POP",
+    "valoare": 10516707
+  },
+  {
+    "tara": "CZ",
+    "an": "2023",
+    "indicator": "POP",
+    "valoare": 10827529
+  },
+  {
+    "tara": "DK",
+    "an": "2009",
+    "indicator": "POP",
+    "valoare": 5511451
+  },
+  {
+    "tara": "DK",
+    "an": "2010",
+    "indicator": "POP",
+    "valoare": 5534738
+  },
+  {
+    "tara": "DK",
+    "an": "2011",
+    "indicator": "POP",
+    "valoare": 5560628
+  },
+  {
+    "tara": "DK",
+    "an": "2012",
+    "indicator": "POP",
+    "valoare": 5580516
+  },
+  {
+    "tara": "DK",
+    "an": "2013",
+    "indicator": "POP",
+    "valoare": 5602628
+  },
+  {
+    "tara": "DK",
+    "an": "2014",
+    "indicator": "POP",
+    "valoare": 5627235
+  },
+  {
+    "tara": "DK",
+    "an": "2015",
+    "indicator": "POP",
+    "valoare": 5659715
+  },
+  {
+    "tara": "DK",
+    "an": "2016",
+    "indicator": "POP",
+    "valoare": 5707251
+  },
+  {
+    "tara": "DK",
+    "an": "2017",
+    "indicator": "POP",
+    "valoare": 5748769
+  },
+  {
+    "tara": "DK",
+    "an": "2018",
+    "indicator": "POP",
+    "valoare": 5781190
+  },
+  {
+    "tara": "DK",
+    "an": "2019",
+    "indicator": "POP",
+    "valoare": 5806081
+  },
+  {
+    "tara": "DK",
+    "an": "2020",
+    "indicator": "POP",
+    "valoare": 5822763
+  },
+  {
+    "tara": "DK",
+    "an": "2021",
+    "indicator": "POP",
+    "valoare": 5840045
+  },
+  {
+    "tara": "DK",
+    "an": "2022",
+    "indicator": "POP",
+    "valoare": 5873420
+  },
+  {
+    "tara": "DK",
+    "an": "2023",
+    "indicator": "POP",
+    "valoare": 5932654
+  },
+  {
+    "tara": "DE",
+    "an": "2009",
+    "indicator": "POP",
+    "valoare": 82002356
+  },
+  {
+    "tara": "DE",
+    "an": "2010",
+    "indicator": "POP",
+    "valoare": 81802257
+  },
+  {
+    "tara": "DE",
+    "an": "2011",
+    "indicator": "POP",
+    "valoare": 80222065
+  },
+  {
+    "tara": "DE",
+    "an": "2012",
+    "indicator": "POP",
+    "valoare": 80327900
+  },
+  {
+    "tara": "DE",
+    "an": "2013",
+    "indicator": "POP",
+    "valoare": 80523746
+  },
+  {
+    "tara": "DE",
+    "an": "2014",
+    "indicator": "POP",
+    "valoare": 80767463
+  },
+  {
+    "tara": "DE",
+    "an": "2015",
+    "indicator": "POP",
+    "valoare": 81197537
+  },
+  {
+    "tara": "DE",
+    "an": "2016",
+    "indicator": "POP",
+    "valoare": 82175684
+  },
+  {
+    "tara": "DE",
+    "an": "2017",
+    "indicator": "POP",
+    "valoare": 82521653
+  },
+  {
+    "tara": "DE",
+    "an": "2018",
+    "indicator": "POP",
+    "valoare": 82792351
+  },
+  {
+    "tara": "DE",
+    "an": "2019",
+    "indicator": "POP",
+    "valoare": 83019213
+  },
+  {
+    "tara": "DE",
+    "an": "2020",
+    "indicator": "POP",
+    "valoare": 83166711
+  },
+  {
+    "tara": "DE",
+    "an": "2021",
+    "indicator": "POP",
+    "valoare": 83155031
+  },
+  {
+    "tara": "DE",
+    "an": "2022",
+    "indicator": "POP",
+    "valoare": 83237124
+  },
+  {
+    "tara": "DE",
+    "an": "2023",
+    "indicator": "POP",
+    "valoare": 83118501
+  },
+  {
+    "tara": "EE",
+    "an": "2009",
+    "indicator": "POP",
+    "valoare": 1335740
+  },
+  {
+    "tara": "EE",
+    "an": "2010",
+    "indicator": "POP",
+    "valoare": 1333290
+  },
+  {
+    "tara": "EE",
+    "an": "2011",
+    "indicator": "POP",
+    "valoare": 1329660
+  },
+  {
+    "tara": "EE",
+    "an": "2012",
+    "indicator": "POP",
+    "valoare": 1325217
+  },
+  {
+    "tara": "EE",
+    "an": "2013",
+    "indicator": "POP",
+    "valoare": 1320174
+  },
+  {
+    "tara": "EE",
+    "an": "2014",
+    "indicator": "POP",
+    "valoare": 1315819
+  },
+  {
+    "tara": "EE",
+    "an": "2015",
+    "indicator": "POP",
+    "valoare": 1314870
+  },
+  {
+    "tara": "EE",
+    "an": "2016",
+    "indicator": "POP",
+    "valoare": 1315944
+  },
+  {
+    "tara": "EE",
+    "an": "2017",
+    "indicator": "POP",
+    "valoare": 1315635
+  },
+  {
+    "tara": "EE",
+    "an": "2018",
+    "indicator": "POP",
+    "valoare": 1319133
+  },
+  {
+    "tara": "EE",
+    "an": "2019",
+    "indicator": "POP",
+    "valoare": 1324820
+  },
+  {
+    "tara": "EE",
+    "an": "2020",
+    "indicator": "POP",
+    "valoare": 1328976
+  },
+  {
+    "tara": "EE",
+    "an": "2021",
+    "indicator": "POP",
+    "valoare": 1330068
+  },
+  {
+    "tara": "EE",
+    "an": "2022",
+    "indicator": "POP",
+    "valoare": 1331796
+  },
+  {
+    "tara": "EE",
+    "an": "2023",
+    "indicator": "POP",
+    "valoare": 1365884
+  },
+  {
+    "tara": "IE",
+    "an": "2009",
+    "indicator": "POP",
+    "valoare": 4521322
+  },
+  {
+    "tara": "IE",
+    "an": "2010",
+    "indicator": "POP",
+    "valoare": 4549428
+  },
+  {
+    "tara": "IE",
+    "an": "2011",
+    "indicator": "POP",
+    "valoare": 4570881
+  },
+  {
+    "tara": "IE",
+    "an": "2012",
+    "indicator": "POP",
+    "valoare": 4589287
+  },
+  {
+    "tara": "IE",
+    "an": "2013",
+    "indicator": "POP",
+    "valoare": 4609779
+  },
+  {
+    "tara": "IE",
+    "an": "2014",
+    "indicator": "POP",
+    "valoare": 4637852
+  },
+  {
+    "tara": "IE",
+    "an": "2015",
+    "indicator": "POP",
+    "valoare": 4677627
+  },
+  {
+    "tara": "IE",
+    "an": "2016",
+    "indicator": "POP",
+    "valoare": 4726286
+  },
+  {
+    "tara": "IE",
+    "an": "2017",
+    "indicator": "POP",
+    "valoare": 4799157
+  },
+  {
+    "tara": "IE",
+    "an": "2018",
+    "indicator": "POP",
+    "valoare": 4855733
+  },
+  {
+    "tara": "IE",
+    "an": "2019",
+    "indicator": "POP",
+    "valoare": 4940311
+  },
+  {
+    "tara": "IE",
+    "an": "2020",
+    "indicator": "POP",
+    "valoare": 5012600
+  },
+  {
+    "tara": "IE",
+    "an": "2021",
+    "indicator": "POP",
+    "valoare": 5066893
+  },
+  {
+    "tara": "IE",
+    "an": "2022",
+    "indicator": "POP",
+    "valoare": 5154277
+  },
+  {
+    "tara": "IE",
+    "an": "2023",
+    "indicator": "POP",
+    "valoare": 5271395
+  },
+  {
+    "tara": "EL",
+    "an": "2009",
+    "indicator": "POP",
+    "valoare": 11094745
+  },
+  {
+    "tara": "EL",
+    "an": "2010",
+    "indicator": "POP",
+    "valoare": 11119289
+  },
+  {
+    "tara": "EL",
+    "an": "2011",
+    "indicator": "POP",
+    "valoare": 11123392
+  },
+  {
+    "tara": "EL",
+    "an": "2012",
+    "indicator": "POP",
+    "valoare": 11086406
+  },
+  {
+    "tara": "EL",
+    "an": "2013",
+    "indicator": "POP",
+    "valoare": 11003615
+  },
+  {
+    "tara": "EL",
+    "an": "2014",
+    "indicator": "POP",
+    "valoare": 10926807
+  },
+  {
+    "tara": "EL",
+    "an": "2015",
+    "indicator": "POP",
+    "valoare": 10858018
+  },
+  {
+    "tara": "EL",
+    "an": "2016",
+    "indicator": "POP",
+    "valoare": 10783748
+  },
+  {
+    "tara": "EL",
+    "an": "2017",
+    "indicator": "POP",
+    "valoare": 10768193
+  },
+  {
+    "tara": "EL",
+    "an": "2018",
+    "indicator": "POP",
+    "valoare": 10741165
+  },
+  {
+    "tara": "EL",
+    "an": "2019",
+    "indicator": "POP",
+    "valoare": 10724599
+  },
+  {
+    "tara": "EL",
+    "an": "2020",
+    "indicator": "POP",
+    "valoare": 10718565
+  },
+  {
+    "tara": "EL",
+    "an": "2021",
+    "indicator": "POP",
+    "valoare": 10678632
+  },
+  {
+    "tara": "EL",
+    "an": "2022",
+    "indicator": "POP",
+    "valoare": 10461627
+  },
+  {
+    "tara": "EL",
+    "an": "2023",
+    "indicator": "POP",
+    "valoare": 10413982
+  },
+  {
+    "tara": "ES",
+    "an": "2009",
+    "indicator": "POP",
+    "valoare": 46239273
+  },
+  {
+    "tara": "ES",
+    "an": "2010",
+    "indicator": "POP",
+    "valoare": 46486619
+  },
+  {
+    "tara": "ES",
+    "an": "2011",
+    "indicator": "POP",
+    "valoare": 46667174
+  },
+  {
+    "tara": "ES",
+    "an": "2012",
+    "indicator": "POP",
+    "valoare": 46818219
+  },
+  {
+    "tara": "ES",
+    "an": "2013",
+    "indicator": "POP",
+    "valoare": 46712650
+  },
+  {
+    "tara": "ES",
+    "an": "2014",
+    "indicator": "POP",
+    "valoare": 46495744
+  },
+  {
+    "tara": "ES",
+    "an": "2015",
+    "indicator": "POP",
+    "valoare": 46425722
+  },
+  {
+    "tara": "ES",
+    "an": "2016",
+    "indicator": "POP",
+    "valoare": 46418884
+  },
+  {
+    "tara": "ES",
+    "an": "2017",
+    "indicator": "POP",
+    "valoare": 46497393
+  },
+  {
+    "tara": "ES",
+    "an": "2018",
+    "indicator": "POP",
+    "valoare": 46645070
+  },
+  {
+    "tara": "ES",
+    "an": "2019",
+    "indicator": "POP",
+    "valoare": 46918951
+  },
+  {
+    "tara": "ES",
+    "an": "2020",
+    "indicator": "POP",
+    "valoare": 47318050
+  },
+  {
+    "tara": "ES",
+    "an": "2021",
+    "indicator": "POP",
+    "valoare": 47400798
+  },
+  {
+    "tara": "ES",
+    "an": "2022",
+    "indicator": "POP",
+    "valoare": 47486843
+  },
+  {
+    "tara": "ES",
+    "an": "2023",
+    "indicator": "POP",
+    "valoare": 48085361
+  },
+  {
+    "tara": "FR",
+    "an": "2009",
+    "indicator": "POP",
+    "valoare": 64350226
+  },
+  {
+    "tara": "FR",
+    "an": "2010",
+    "indicator": "POP",
+    "valoare": 64658856
+  },
+  {
+    "tara": "FR",
+    "an": "2011",
+    "indicator": "POP",
+    "valoare": 64978721
+  },
+  {
+    "tara": "FR",
+    "an": "2012",
+    "indicator": "POP",
+    "valoare": 65276983
+  },
+  {
+    "tara": "FR",
+    "an": "2013",
+    "indicator": "POP",
+    "valoare": 65600350
+  },
+  {
+    "tara": "FR",
+    "an": "2014",
+    "indicator": "POP",
+    "valoare": 66165980
+  },
+  {
+    "tara": "FR",
+    "an": "2015",
+    "indicator": "POP",
+    "valoare": 66458153
+  },
+  {
+    "tara": "FR",
+    "an": "2016",
+    "indicator": "POP",
+    "valoare": 66638391
+  },
+  {
+    "tara": "FR",
+    "an": "2017",
+    "indicator": "POP",
+    "valoare": 66809816
+  },
+  {
+    "tara": "FR",
+    "an": "2018",
+    "indicator": "POP",
+    "valoare": 67026224
+  },
+  {
+    "tara": "FR",
+    "an": "2019",
+    "indicator": "POP",
+    "valoare": 67290471
+  },
+  {
+    "tara": "FR",
+    "an": "2020",
+    "indicator": "POP",
+    "valoare": 67473651
+  },
+  {
+    "tara": "FR",
+    "an": "2021",
+    "indicator": "POP",
+    "valoare": 67728568
+  },
+  {
+    "tara": "FR",
+    "an": "2022",
+    "indicator": "POP",
+    "valoare": 68091703
+  },
+  {
+    "tara": "FR",
+    "an": "2023",
+    "indicator": "POP",
+    "valoare": 68277210
+  },
+  {
+    "tara": "HR",
+    "an": "2009",
+    "indicator": "POP",
+    "valoare": 4309796
+  },
+  {
+    "tara": "HR",
+    "an": "2010",
+    "indicator": "POP",
+    "valoare": 4302847
+  },
+  {
+    "tara": "HR",
+    "an": "2011",
+    "indicator": "POP",
+    "valoare": 4289857
+  },
+  {
+    "tara": "HR",
+    "an": "2012",
+    "indicator": "POP",
+    "valoare": 4275984
+  },
+  {
+    "tara": "HR",
+    "an": "2013",
+    "indicator": "POP",
+    "valoare": 4247803
+  },
+  {
+    "tara": "HR",
+    "an": "2014",
+    "indicator": "POP",
+    "valoare": 4217632
+  },
+  {
+    "tara": "HR",
+    "an": "2015",
+    "indicator": "POP",
+    "valoare": 4180915
+  },
+  {
+    "tara": "HR",
+    "an": "2016",
+    "indicator": "POP",
+    "valoare": 4131115
+  },
+  {
+    "tara": "HR",
+    "an": "2017",
+    "indicator": "POP",
+    "valoare": 4078769
+  },
+  {
+    "tara": "HR",
+    "an": "2018",
+    "indicator": "POP",
+    "valoare": 4014341
+  },
+  {
+    "tara": "HR",
+    "an": "2019",
+    "indicator": "POP",
+    "valoare": 3968676
+  },
+  {
+    "tara": "HR",
+    "an": "2020",
+    "indicator": "POP",
+    "valoare": 3933511
+  },
+  {
+    "tara": "HR",
+    "an": "2021",
+    "indicator": "POP",
+    "valoare": 3893026
+  },
+  {
+    "tara": "HR",
+    "an": "2022",
+    "indicator": "POP",
+    "valoare": 3862305
+  },
+  {
+    "tara": "HR",
+    "an": "2023",
+    "indicator": "POP",
+    "valoare": 3850894
+  },
+  {
+    "tara": "IT",
+    "an": "2009",
+    "indicator": "POP",
+    "valoare": 59420592
+  },
+  {
+    "tara": "IT",
+    "an": "2010",
+    "indicator": "POP",
+    "valoare": 59690316
+  },
+  {
+    "tara": "IT",
+    "an": "2011",
+    "indicator": "POP",
+    "valoare": 59948497
+  },
+  {
+    "tara": "IT",
+    "an": "2012",
+    "indicator": "POP",
+    "valoare": 60105185
+  },
+  {
+    "tara": "IT",
+    "an": "2013",
+    "indicator": "POP",
+    "valoare": 60277309
+  },
+  {
+    "tara": "IT",
+    "an": "2014",
+    "indicator": "POP",
+    "valoare": 60345917
+  },
+  {
+    "tara": "IT",
+    "an": "2015",
+    "indicator": "POP",
+    "valoare": 60295497
+  },
+  {
+    "tara": "IT",
+    "an": "2016",
+    "indicator": "POP",
+    "valoare": 60163712
+  },
+  {
+    "tara": "IT",
+    "an": "2017",
+    "indicator": "POP",
+    "valoare": 60066734
+  },
+  {
+    "tara": "IT",
+    "an": "2018",
+    "indicator": "POP",
+    "valoare": 59937769
+  },
+  {
+    "tara": "IT",
+    "an": "2019",
+    "indicator": "POP",
+    "valoare": 59816673
+  },
+  {
+    "tara": "IT",
+    "an": "2020",
+    "indicator": "POP",
+    "valoare": 59641488
+  },
+  {
+    "tara": "IT",
+    "an": "2021",
+    "indicator": "POP",
+    "valoare": 59236213
+  },
+  {
+    "tara": "IT",
+    "an": "2022",
+    "indicator": "POP",
+    "valoare": 59030133
+  },
+  {
+    "tara": "IT",
+    "an": "2023",
+    "indicator": "POP",
+    "valoare": 58997201
+  },
+  {
+    "tara": "CY",
+    "an": "2009",
+    "indicator": "POP",
+    "valoare": 796930
+  },
+  {
+    "tara": "CY",
+    "an": "2010",
+    "indicator": "POP",
+    "valoare": 819140
+  },
+  {
+    "tara": "CY",
+    "an": "2011",
+    "indicator": "POP",
+    "valoare": 839751
+  },
+  {
+    "tara": "CY",
+    "an": "2012",
+    "indicator": "POP",
+    "valoare": 862011
+  },
+  {
+    "tara": "CY",
+    "an": "2013",
+    "indicator": "POP",
+    "valoare": 862854
+  },
+  {
+    "tara": "CY",
+    "an": "2014",
+    "indicator": "POP",
+    "valoare": 860032
+  },
+  {
+    "tara": "CY",
+    "an": "2015",
+    "indicator": "POP",
+    "valoare": 860846
+  },
+  {
+    "tara": "CY",
+    "an": "2016",
+    "indicator": "POP",
+    "valoare": 863764
+  },
+  {
+    "tara": "CY",
+    "an": "2017",
+    "indicator": "POP",
+    "valoare": 869878
+  },
+  {
+    "tara": "CY",
+    "an": "2018",
+    "indicator": "POP",
+    "valoare": 878601
+  },
+  {
+    "tara": "CY",
+    "an": "2019",
+    "indicator": "POP",
+    "valoare": 890194
+  },
+  {
+    "tara": "CY",
+    "an": "2020",
+    "indicator": "POP",
+    "valoare": 902429
+  },
+  {
+    "tara": "CY",
+    "an": "2021",
+    "indicator": "POP",
+    "valoare": 914476
+  },
+  {
+    "tara": "CY",
+    "an": "2022",
+    "indicator": "POP",
+    "valoare": 929764
+  },
+  {
+    "tara": "CY",
+    "an": "2023",
+    "indicator": "POP",
+    "valoare": 949084
+  },
+  {
+    "tara": "LV",
+    "an": "2009",
+    "indicator": "POP",
+    "valoare": 2162834
+  },
+  {
+    "tara": "LV",
+    "an": "2010",
+    "indicator": "POP",
+    "valoare": 2120504
+  },
+  {
+    "tara": "LV",
+    "an": "2011",
+    "indicator": "POP",
+    "valoare": 2074605
+  },
+  {
+    "tara": "LV",
+    "an": "2012",
+    "indicator": "POP",
+    "valoare": 2044813
+  },
+  {
+    "tara": "LV",
+    "an": "2013",
+    "indicator": "POP",
+    "valoare": 2023825
+  },
+  {
+    "tara": "LV",
+    "an": "2014",
+    "indicator": "POP",
+    "valoare": 2001468
+  },
+  {
+    "tara": "LV",
+    "an": "2015",
+    "indicator": "POP",
+    "valoare": 1986096
+  },
+  {
+    "tara": "LV",
+    "an": "2016",
+    "indicator": "POP",
+    "valoare": 1968957
+  },
+  {
+    "tara": "LV",
+    "an": "2017",
+    "indicator": "POP",
+    "valoare": 1950116
+  },
+  {
+    "tara": "LV",
+    "an": "2018",
+    "indicator": "POP",
+    "valoare": 1934379
+  },
+  {
+    "tara": "LV",
+    "an": "2019",
+    "indicator": "POP",
+    "valoare": 1919968
+  },
+  {
+    "tara": "LV",
+    "an": "2020",
+    "indicator": "POP",
+    "valoare": 1907675
+  },
+  {
+    "tara": "LV",
+    "an": "2021",
+    "indicator": "POP",
+    "valoare": 1893223
+  },
+  {
+    "tara": "LV",
+    "an": "2022",
+    "indicator": "POP",
+    "valoare": 1875757
+  },
+  {
+    "tara": "LV",
+    "an": "2023",
+    "indicator": "POP",
+    "valoare": 1883008
+  },
+  {
+    "tara": "LT",
+    "an": "2009",
+    "indicator": "POP",
+    "valoare": 3183856
+  },
+  {
+    "tara": "LT",
+    "an": "2010",
+    "indicator": "POP",
+    "valoare": 3141976
+  },
+  {
+    "tara": "LT",
+    "an": "2011",
+    "indicator": "POP",
+    "valoare": 3052588
+  },
+  {
+    "tara": "LT",
+    "an": "2012",
+    "indicator": "POP",
+    "valoare": 3003641
+  },
+  {
+    "tara": "LT",
+    "an": "2013",
+    "indicator": "POP",
+    "valoare": 2974637
+  },
+  {
+    "tara": "LT",
+    "an": "2014",
+    "indicator": "POP",
+    "valoare": 2947862
+  },
+  {
+    "tara": "LT",
+    "an": "2015",
+    "indicator": "POP",
+    "valoare": 2926644
+  },
+  {
+    "tara": "LT",
+    "an": "2016",
+    "indicator": "POP",
+    "valoare": 2895573
+  },
+  {
+    "tara": "LT",
+    "an": "2017",
+    "indicator": "POP",
+    "valoare": 2859077
+  },
+  {
+    "tara": "LT",
+    "an": "2018",
+    "indicator": "POP",
+    "valoare": 2826200
+  },
+  {
+    "tara": "LT",
+    "an": "2019",
+    "indicator": "POP",
+    "valoare": 2812200
+  },
+  {
+    "tara": "LT",
+    "an": "2020",
+    "indicator": "POP",
+    "valoare": 2809977
+  },
+  {
+    "tara": "LT",
+    "an": "2021",
+    "indicator": "POP",
+    "valoare": 2810761
+  },
+  {
+    "tara": "LT",
+    "an": "2022",
+    "indicator": "POP",
+    "valoare": 2805998
+  },
+  {
+    "tara": "LT",
+    "an": "2023",
+    "indicator": "POP",
+    "valoare": 2857279
+  },
+  {
+    "tara": "LU",
+    "an": "2009",
+    "indicator": "POP",
+    "valoare": 493500
+  },
+  {
+    "tara": "LU",
+    "an": "2010",
+    "indicator": "POP",
+    "valoare": 502066
+  },
+  {
+    "tara": "LU",
+    "an": "2011",
+    "indicator": "POP",
+    "valoare": 511840
+  },
+  {
+    "tara": "LU",
+    "an": "2012",
+    "indicator": "POP",
+    "valoare": 524853
+  },
+  {
+    "tara": "LU",
+    "an": "2013",
+    "indicator": "POP",
+    "valoare": 537039
+  },
+  {
+    "tara": "LU",
+    "an": "2014",
+    "indicator": "POP",
+    "valoare": 549680
+  },
+  {
+    "tara": "LU",
+    "an": "2015",
+    "indicator": "POP",
+    "valoare": 562958
+  },
+  {
+    "tara": "LU",
+    "an": "2016",
+    "indicator": "POP",
+    "valoare": 576249
+  },
+  {
+    "tara": "LU",
+    "an": "2017",
+    "indicator": "POP",
+    "valoare": 590667
+  },
+  {
+    "tara": "LU",
+    "an": "2018",
+    "indicator": "POP",
+    "valoare": 602005
+  },
+  {
+    "tara": "LU",
+    "an": "2019",
+    "indicator": "POP",
+    "valoare": 613894
+  },
+  {
+    "tara": "LU",
+    "an": "2020",
+    "indicator": "POP",
+    "valoare": 626108
+  },
+  {
+    "tara": "LU",
+    "an": "2021",
+    "indicator": "POP",
+    "valoare": 634730
+  },
+  {
+    "tara": "LU",
+    "an": "2022",
+    "indicator": "POP",
+    "valoare": 645397
+  },
+  {
+    "tara": "LU",
+    "an": "2023",
+    "indicator": "POP",
+    "valoare": 660809
+  },
+  {
+    "tara": "HU",
+    "an": "2009",
+    "indicator": "POP",
+    "valoare": 10030975
+  },
+  {
+    "tara": "HU",
+    "an": "2010",
+    "indicator": "POP",
+    "valoare": 10014324
+  },
+  {
+    "tara": "HU",
+    "an": "2011",
+    "indicator": "POP",
+    "valoare": 9985722
+  },
+  {
+    "tara": "HU",
+    "an": "2012",
+    "indicator": "POP",
+    "valoare": 9931925
+  },
+  {
+    "tara": "HU",
+    "an": "2013",
+    "indicator": "POP",
+    "valoare": 9895250
+  },
+  {
+    "tara": "HU",
+    "an": "2014",
+    "indicator": "POP",
+    "valoare": 9850217
+  },
+  {
+    "tara": "HU",
+    "an": "2015",
+    "indicator": "POP",
+    "valoare": 9815858
+  },
+  {
+    "tara": "HU",
+    "an": "2016",
+    "indicator": "POP",
+    "valoare": 9779652
+  },
+  {
+    "tara": "HU",
+    "an": "2017",
+    "indicator": "POP",
+    "valoare": 9739857
+  },
+  {
+    "tara": "HU",
+    "an": "2018",
+    "indicator": "POP",
+    "valoare": 9713655
+  },
+  {
+    "tara": "HU",
+    "an": "2019",
+    "indicator": "POP",
+    "valoare": 9700272
+  },
+  {
+    "tara": "HU",
+    "an": "2020",
+    "indicator": "POP",
+    "valoare": 9689376
+  },
+  {
+    "tara": "HU",
+    "an": "2021",
+    "indicator": "POP",
+    "valoare": 9651461
+  },
+  {
+    "tara": "HU",
+    "an": "2022",
+    "indicator": "POP",
+    "valoare": 9610403
+  },
+  {
+    "tara": "HU",
+    "an": "2023",
+    "indicator": "POP",
+    "valoare": 9599744
+  },
+  {
+    "tara": "MT",
+    "an": "2009",
+    "indicator": "POP",
+    "valoare": 410926
+  },
+  {
+    "tara": "MT",
+    "an": "2010",
+    "indicator": "POP",
+    "valoare": 414027
+  },
+  {
+    "tara": "MT",
+    "an": "2011",
+    "indicator": "POP",
+    "valoare": 414989
+  },
+  {
+    "tara": "MT",
+    "an": "2012",
+    "indicator": "POP",
+    "valoare": 417546
+  },
+  {
+    "tara": "MT",
+    "an": "2013",
+    "indicator": "POP",
+    "valoare": 421464
+  },
+  {
+    "tara": "MT",
+    "an": "2014",
+    "indicator": "POP",
+    "valoare": 428156
+  },
+  {
+    "tara": "MT",
+    "an": "2015",
+    "indicator": "POP",
+    "valoare": 438805
+  },
+  {
+    "tara": "MT",
+    "an": "2016",
+    "indicator": "POP",
+    "valoare": 449635
+  },
+  {
+    "tara": "MT",
+    "an": "2017",
+    "indicator": "POP",
+    "valoare": 459375
+  },
+  {
+    "tara": "MT",
+    "an": "2018",
+    "indicator": "POP",
+    "valoare": 474837
+  },
+  {
+    "tara": "MT",
+    "an": "2019",
+    "indicator": "POP",
+    "valoare": 492968
+  },
+  {
+    "tara": "MT",
+    "an": "2020",
+    "indicator": "POP",
+    "valoare": 514855
+  },
+  {
+    "tara": "MT",
+    "an": "2021",
+    "indicator": "POP",
+    "valoare": 516125
+  },
+  {
+    "tara": "MT",
+    "an": "2022",
+    "indicator": "POP",
+    "valoare": 520174
+  },
+  {
+    "tara": "MT",
+    "an": "2023",
+    "indicator": "POP",
+    "valoare": 542051
+  },
+  {
+    "tara": "NL",
+    "an": "2009",
+    "indicator": "POP",
+    "valoare": 16485787
+  },
+  {
+    "tara": "NL",
+    "an": "2010",
+    "indicator": "POP",
+    "valoare": 16574989
+  },
+  {
+    "tara": "NL",
+    "an": "2011",
+    "indicator": "POP",
+    "valoare": 16655799
+  },
+  {
+    "tara": "NL",
+    "an": "2012",
+    "indicator": "POP",
+    "valoare": 16730348
+  },
+  {
+    "tara": "NL",
+    "an": "2013",
+    "indicator": "POP",
+    "valoare": 16779575
+  },
+  {
+    "tara": "NL",
+    "an": "2014",
+    "indicator": "POP",
+    "valoare": 16829289
+  },
+  {
+    "tara": "NL",
+    "an": "2015",
+    "indicator": "POP",
+    "valoare": 16900726
+  },
+  {
+    "tara": "NL",
+    "an": "2016",
+    "indicator": "POP",
+    "valoare": 16979120
+  },
+  {
+    "tara": "NL",
+    "an": "2017",
+    "indicator": "POP",
+    "valoare": 17081507
+  },
+  {
+    "tara": "NL",
+    "an": "2018",
+    "indicator": "POP",
+    "valoare": 17181084
+  },
+  {
+    "tara": "NL",
+    "an": "2019",
+    "indicator": "POP",
+    "valoare": 17282163
+  },
+  {
+    "tara": "NL",
+    "an": "2020",
+    "indicator": "POP",
+    "valoare": 17407585
+  },
+  {
+    "tara": "NL",
+    "an": "2021",
+    "indicator": "POP",
+    "valoare": 17475415
+  },
+  {
+    "tara": "NL",
+    "an": "2022",
+    "indicator": "POP",
+    "valoare": 17590672
+  },
+  {
+    "tara": "NL",
+    "an": "2023",
+    "indicator": "POP",
+    "valoare": 17811291
+  },
+  {
+    "tara": "AT",
+    "an": "2009",
+    "indicator": "POP",
+    "valoare": 8335003
+  },
+  {
+    "tara": "AT",
+    "an": "2010",
+    "indicator": "POP",
+    "valoare": 8351643
+  },
+  {
+    "tara": "AT",
+    "an": "2011",
+    "indicator": "POP",
+    "valoare": 8375164
+  },
+  {
+    "tara": "AT",
+    "an": "2012",
+    "indicator": "POP",
+    "valoare": 8408121
+  },
+  {
+    "tara": "AT",
+    "an": "2013",
+    "indicator": "POP",
+    "valoare": 8451860
+  },
+  {
+    "tara": "AT",
+    "an": "2014",
+    "indicator": "POP",
+    "valoare": 8507786
+  },
+  {
+    "tara": "AT",
+    "an": "2015",
+    "indicator": "POP",
+    "valoare": 8584926
+  },
+  {
+    "tara": "AT",
+    "an": "2016",
+    "indicator": "POP",
+    "valoare": 8700471
+  },
+  {
+    "tara": "AT",
+    "an": "2017",
+    "indicator": "POP",
+    "valoare": 8772865
+  },
+  {
+    "tara": "AT",
+    "an": "2018",
+    "indicator": "POP",
+    "valoare": 8822267
+  },
+  {
+    "tara": "AT",
+    "an": "2019",
+    "indicator": "POP",
+    "valoare": 8858775
+  },
+  {
+    "tara": "AT",
+    "an": "2020",
+    "indicator": "POP",
+    "valoare": 8901064
+  },
+  {
+    "tara": "AT",
+    "an": "2021",
+    "indicator": "POP",
+    "valoare": 8932664
+  },
+  {
+    "tara": "AT",
+    "an": "2022",
+    "indicator": "POP",
+    "valoare": 8978929
+  },
+  {
+    "tara": "AT",
+    "an": "2023",
+    "indicator": "POP",
+    "valoare": 9104772
+  },
+  {
+    "tara": "PL",
+    "an": "2009",
+    "indicator": "POP",
+    "valoare": 38135876
+  },
+  {
+    "tara": "PL",
+    "an": "2010",
+    "indicator": "POP",
+    "valoare": 38022869
+  },
+  {
+    "tara": "PL",
+    "an": "2011",
+    "indicator": "POP",
+    "valoare": 38062718
+  },
+  {
+    "tara": "PL",
+    "an": "2012",
+    "indicator": "POP",
+    "valoare": 38063792
+  },
+  {
+    "tara": "PL",
+    "an": "2013",
+    "indicator": "POP",
+    "valoare": 38062535
+  },
+  {
+    "tara": "PL",
+    "an": "2014",
+    "indicator": "POP",
+    "valoare": 38017856
+  },
+  {
+    "tara": "PL",
+    "an": "2015",
+    "indicator": "POP",
+    "valoare": 38005614
+  },
+  {
+    "tara": "PL",
+    "an": "2016",
+    "indicator": "POP",
+    "valoare": 37967209
+  },
+  {
+    "tara": "PL",
+    "an": "2017",
+    "indicator": "POP",
+    "valoare": 37972964
+  },
+  {
+    "tara": "PL",
+    "an": "2018",
+    "indicator": "POP",
+    "valoare": 37976687
+  },
+  {
+    "tara": "PL",
+    "an": "2019",
+    "indicator": "POP",
+    "valoare": 37972812
+  },
+  {
+    "tara": "PL",
+    "an": "2020",
+    "indicator": "POP",
+    "valoare": 37958138
+  },
+  {
+    "tara": "PL",
+    "an": "2021",
+    "indicator": "POP",
+    "valoare": 37073357
+  },
+  {
+    "tara": "PL",
+    "an": "2022",
+    "indicator": "POP",
+    "valoare": 36889761
+  },
+  {
+    "tara": "PL",
+    "an": "2023",
+    "indicator": "POP",
+    "valoare": 36753736
+  },
+  {
+    "tara": "PT",
+    "an": "2009",
+    "indicator": "POP",
+    "valoare": 10563014
+  },
+  {
+    "tara": "PT",
+    "an": "2010",
+    "indicator": "POP",
+    "valoare": 10573479
+  },
+  {
+    "tara": "PT",
+    "an": "2011",
+    "indicator": "POP",
+    "valoare": 10572721
+  },
+  {
+    "tara": "PT",
+    "an": "2012",
+    "indicator": "POP",
+    "valoare": 10558950
+  },
+  {
+    "tara": "PT",
+    "an": "2013",
+    "indicator": "POP",
+    "valoare": 10503889
+  },
+  {
+    "tara": "PT",
+    "an": "2014",
+    "indicator": "POP",
+    "valoare": 10444092
+  },
+  {
+    "tara": "PT",
+    "an": "2015",
+    "indicator": "POP",
+    "valoare": 10395121
+  },
+  {
+    "tara": "PT",
+    "an": "2016",
+    "indicator": "POP",
+    "valoare": 10368554
+  },
+  {
+    "tara": "PT",
+    "an": "2017",
+    "indicator": "POP",
+    "valoare": 10344478
+  },
+  {
+    "tara": "PT",
+    "an": "2018",
+    "indicator": "POP",
+    "valoare": 10335770
+  },
+  {
+    "tara": "PT",
+    "an": "2019",
+    "indicator": "POP",
+    "valoare": 10333496
+  },
+  {
+    "tara": "PT",
+    "an": "2020",
+    "indicator": "POP",
+    "valoare": 10375395
+  },
+  {
+    "tara": "PT",
+    "an": "2021",
+    "indicator": "POP",
+    "valoare": 10394297
+  },
+  {
+    "tara": "PT",
+    "an": "2022",
+    "indicator": "POP",
+    "valoare": 10421117
+  },
+  {
+    "tara": "PT",
+    "an": "2023",
+    "indicator": "POP",
+    "valoare": 10516621
+  },
+  {
+    "tara": "RO",
+    "an": "2009",
+    "indicator": "POP",
+    "valoare": 20440290
+  },
+  {
+    "tara": "RO",
+    "an": "2010",
+    "indicator": "POP",
+    "valoare": 20294683
+  },
+  {
+    "tara": "RO",
+    "an": "2011",
+    "indicator": "POP",
+    "valoare": 20199059
+  },
+  {
+    "tara": "RO",
+    "an": "2012",
+    "indicator": "POP",
+    "valoare": 20095996
+  },
+  {
+    "tara": "RO",
+    "an": "2013",
+    "indicator": "POP",
+    "valoare": 20020074
+  },
+  {
+    "tara": "RO",
+    "an": "2014",
+    "indicator": "POP",
+    "valoare": 19947311
+  },
+  {
+    "tara": "RO",
+    "an": "2015",
+    "indicator": "POP",
+    "valoare": 19870647
+  },
+  {
+    "tara": "RO",
+    "an": "2016",
+    "indicator": "POP",
+    "valoare": 19760585
+  },
+  {
+    "tara": "RO",
+    "an": "2017",
+    "indicator": "POP",
+    "valoare": 19643949
+  },
+  {
+    "tara": "RO",
+    "an": "2018",
+    "indicator": "POP",
+    "valoare": 19533481
+  },
+  {
+    "tara": "RO",
+    "an": "2019",
+    "indicator": "POP",
+    "valoare": 19414458
+  },
+  {
+    "tara": "RO",
+    "an": "2020",
+    "indicator": "POP",
+    "valoare": 19328838
+  },
+  {
+    "tara": "RO",
+    "an": "2021",
+    "indicator": "POP",
+    "valoare": 19201662
+  },
+  {
+    "tara": "RO",
+    "an": "2022",
+    "indicator": "POP",
+    "valoare": 19042455
+  },
+  {
+    "tara": "RO",
+    "an": "2023",
+    "indicator": "POP",
+    "valoare": 19054548
+  },
+  {
+    "tara": "SI",
+    "an": "2009",
+    "indicator": "POP",
+    "valoare": 2032362
+  },
+  {
+    "tara": "SI",
+    "an": "2010",
+    "indicator": "POP",
+    "valoare": 2046976
+  },
+  {
+    "tara": "SI",
+    "an": "2011",
+    "indicator": "POP",
+    "valoare": 2050189
+  },
+  {
+    "tara": "SI",
+    "an": "2012",
+    "indicator": "POP",
+    "valoare": 2055496
+  },
+  {
+    "tara": "SI",
+    "an": "2013",
+    "indicator": "POP",
+    "valoare": 2058821
+  },
+  {
+    "tara": "SI",
+    "an": "2014",
+    "indicator": "POP",
+    "valoare": 2061085
+  },
+  {
+    "tara": "SI",
+    "an": "2015",
+    "indicator": "POP",
+    "valoare": 2062874
+  },
+  {
+    "tara": "SI",
+    "an": "2016",
+    "indicator": "POP",
+    "valoare": 2064188
+  },
+  {
+    "tara": "SI",
+    "an": "2017",
+    "indicator": "POP",
+    "valoare": 2065895
+  },
+  {
+    "tara": "SI",
+    "an": "2018",
+    "indicator": "POP",
+    "valoare": 2066880
+  },
+  {
+    "tara": "SI",
+    "an": "2019",
+    "indicator": "POP",
+    "valoare": 2080908
+  },
+  {
+    "tara": "SI",
+    "an": "2020",
+    "indicator": "POP",
+    "valoare": 2095861
+  },
+  {
+    "tara": "SI",
+    "an": "2021",
+    "indicator": "POP",
+    "valoare": 2108977
+  },
+  {
+    "tara": "SI",
+    "an": "2022",
+    "indicator": "POP",
+    "valoare": 2107180
+  },
+  {
+    "tara": "SI",
+    "an": "2023",
+    "indicator": "POP",
+    "valoare": 2116972
+  },
+  {
+    "tara": "SK",
+    "an": "2009",
+    "indicator": "POP",
+    "valoare": 5382401
+  },
+  {
+    "tara": "SK",
+    "an": "2010",
+    "indicator": "POP",
+    "valoare": 5390410
+  },
+  {
+    "tara": "SK",
+    "an": "2011",
+    "indicator": "POP",
+    "valoare": 5392446
+  },
+  {
+    "tara": "SK",
+    "an": "2012",
+    "indicator": "POP",
+    "valoare": 5404322
+  },
+  {
+    "tara": "SK",
+    "an": "2013",
+    "indicator": "POP",
+    "valoare": 5410836
+  },
+  {
+    "tara": "SK",
+    "an": "2014",
+    "indicator": "POP",
+    "valoare": 5415949
+  },
+  {
+    "tara": "SK",
+    "an": "2015",
+    "indicator": "POP",
+    "valoare": 5421349
+  },
+  {
+    "tara": "SK",
+    "an": "2016",
+    "indicator": "POP",
+    "valoare": 5426252
+  },
+  {
+    "tara": "SK",
+    "an": "2017",
+    "indicator": "POP",
+    "valoare": 5435343
+  },
+  {
+    "tara": "SK",
+    "an": "2018",
+    "indicator": "POP",
+    "valoare": 5443120
+  },
+  {
+    "tara": "SK",
+    "an": "2019",
+    "indicator": "POP",
+    "valoare": 5450421
+  },
+  {
+    "tara": "SK",
+    "an": "2020",
+    "indicator": "POP",
+    "valoare": 5457873
+  },
+  {
+    "tara": "SK",
+    "an": "2021",
+    "indicator": "POP",
+    "valoare": 5459781
+  },
+  {
+    "tara": "SK",
+    "an": "2022",
+    "indicator": "POP",
+    "valoare": 5434712
+  },
+  {
+    "tara": "SK",
+    "an": "2023",
+    "indicator": "POP",
+    "valoare": 5428792
+  },
+  {
+    "tara": "FI",
+    "an": "2009",
+    "indicator": "POP",
+    "valoare": 5326314
+  },
+  {
+    "tara": "FI",
+    "an": "2010",
+    "indicator": "POP",
+    "valoare": 5351427
+  },
+  {
+    "tara": "FI",
+    "an": "2011",
+    "indicator": "POP",
+    "valoare": 5375276
+  },
+  {
+    "tara": "FI",
+    "an": "2012",
+    "indicator": "POP",
+    "valoare": 5401267
+  },
+  {
+    "tara": "FI",
+    "an": "2013",
+    "indicator": "POP",
+    "valoare": 5426674
+  },
+  {
+    "tara": "FI",
+    "an": "2014",
+    "indicator": "POP",
+    "valoare": 5451270
+  },
+  {
+    "tara": "FI",
+    "an": "2015",
+    "indicator": "POP",
+    "valoare": 5471753
+  },
+  {
+    "tara": "FI",
+    "an": "2016",
+    "indicator": "POP",
+    "valoare": 5487308
+  },
+  {
+    "tara": "FI",
+    "an": "2017",
+    "indicator": "POP",
+    "valoare": 5503297
+  },
+  {
+    "tara": "FI",
+    "an": "2018",
+    "indicator": "POP",
+    "valoare": 5513130
+  },
+  {
+    "tara": "FI",
+    "an": "2019",
+    "indicator": "POP",
+    "valoare": 5517919
+  },
+  {
+    "tara": "FI",
+    "an": "2020",
+    "indicator": "POP",
+    "valoare": 5525292
+  },
+  {
+    "tara": "FI",
+    "an": "2021",
+    "indicator": "POP",
+    "valoare": 5533793
+  },
+  {
+    "tara": "FI",
+    "an": "2022",
+    "indicator": "POP",
+    "valoare": 5548241
+  },
+  {
+    "tara": "FI",
+    "an": "2023",
+    "indicator": "POP",
+    "valoare": 5563970
+  },
+  {
+    "tara": "SE",
+    "an": "2009",
+    "indicator": "POP",
+    "valoare": 9256347
+  },
+  {
+    "tara": "SE",
+    "an": "2010",
+    "indicator": "POP",
+    "valoare": 9340682
+  },
+  {
+    "tara": "SE",
+    "an": "2011",
+    "indicator": "POP",
+    "valoare": 9415570
+  },
+  {
+    "tara": "SE",
+    "an": "2012",
+    "indicator": "POP",
+    "valoare": 9482855
+  },
+  {
+    "tara": "SE",
+    "an": "2013",
+    "indicator": "POP",
+    "valoare": 9555893
+  },
+  {
+    "tara": "SE",
+    "an": "2014",
+    "indicator": "POP",
+    "valoare": 9644864
+  },
+  {
+    "tara": "SE",
+    "an": "2015",
+    "indicator": "POP",
+    "valoare": 9747355
+  },
+  {
+    "tara": "SE",
+    "an": "2016",
+    "indicator": "POP",
+    "valoare": 9851017
+  },
+  {
+    "tara": "SE",
+    "an": "2017",
+    "indicator": "POP",
+    "valoare": 9995153
+  },
+  {
+    "tara": "SE",
+    "an": "2018",
+    "indicator": "POP",
+    "valoare": 10120242
+  },
+  {
+    "tara": "SE",
+    "an": "2019",
+    "indicator": "POP",
+    "valoare": 10230185
+  },
+  {
+    "tara": "SE",
+    "an": "2020",
+    "indicator": "POP",
+    "valoare": 10327589
+  },
+  {
+    "tara": "SE",
+    "an": "2021",
+    "indicator": "POP",
+    "valoare": 10379295
+  },
+  {
+    "tara": "SE",
+    "an": "2022",
+    "indicator": "POP",
+    "valoare": 10452326
+  },
+  {
+    "tara": "SE",
+    "an": "2023",
+    "indicator": "POP",
+    "valoare": 10521556
+  }
+]

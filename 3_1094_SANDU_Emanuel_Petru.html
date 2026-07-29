@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proiect Multimedia - Vizualizare Date - Sandu Emanuel-Petru - Grupa 1094</title>
+    <link rel="stylesheet" href="3_1094_SANDU_Emanuel_Petru.css">
+</head>
+<body onload="startAplicatie()">
+
+    <div class="container-principal">
+       
+        <div class="header">
+            <h1>Proiect Multimedia - Vizualizare Date - Sandu Emanuel-Petru - Grupa 1094</h1>
+            <div id="statusArea" class="status-box">Inițializare aplicație...</div>
+        </div>
+
+        <div class="container-grafice">
+            
+            <div class="card">
+                <div class="titlu-sectiune">1. Histogramă Evoluție Indicator (PIB/SV/Populație)</div>
+                
+                <div class="controale">
+                    <div class="grup-input">
+                        <label>Țară:</label>
+                        <select id="svgTara" onchange="deseneazaGraficSVG()"></select>
+                    </div>
+                    <div class="grup-input">
+                        <label>Indicator:</label>
+                        <select id="svgIndicator" onchange="deseneazaGraficSVG()">
+                            <option value="PIB">PIB per Capita (€)</option>
+                            <option value="SV">Speranță de Viață (ani)</option>
+                            <option value="POP">Populație (locuitori)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div id="svgContainer" class="draw-area"></div>
+            </div>
+
+            <div class="card">
+                <div class="titlu-sectiune">2. Bubble chart - Corelație PIB vs SV</div>
+                
+                <div class="controale">
+                    <div class="grup-input">
+                        <label>An Referință:</label>
+                        <select id="canvasAn" onchange="deseneazaBubbleChart()"></select>
+                    </div>
+                    <button id="btnAnimatie" class="btn-actiune" onclick="startAnimatie()">Start Animație</button>
+                </div>
+
+                <div class="draw-area">
+                    <canvas id="canvasChart" width="800" height="500"></canvas>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="card-tabel">
+            <div class="titlu-sectiune">3. Tabel Comparativ (Heatmap)</div>
+            
+            <div class="controale">
+                <div class="grup-input">
+                    <label>Selectează Anul:</label>
+                    <select id="tabelAn" onchange="genereazaTabel()"></select>
+                </div>
+            </div>
+
+            <table id="tabelDate">
+                <thead>
+                    <tr>
+                        <th>Cod Țară</th>
+                        <th>PIB/locuitor (€)</th>
+                        <th>Speranță Viață (ani)</th>
+                        <th>Populație Totală</th>
+                    </tr>
+                </thead>
+                <tbody id="tabelBody"></tbody>
+            </table>
+        </div>
+
+    </div>
+
+    <div id="tooltip"></div>
+
+    <script src="3_1094_SANDU_Emanuel_Petru.js"></script>
+</body>
+</html>
